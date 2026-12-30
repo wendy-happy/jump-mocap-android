@@ -4,9 +4,10 @@ import android.content.Context
 import android.graphics.Bitmap
 import com.google.mediapipe.framework.image.BitmapImageBuilder
 import com.google.mediapipe.tasks.core.BaseOptions
+import com.google.mediapipe.tasks.core.Delegate
 import com.google.mediapipe.tasks.vision.core.RunningMode
 import com.google.mediapipe.tasks.vision.poselandmarker.PoseLandmarker
-import com.google.mediapipe.tasks.vision.poselandmarker.PoseLandmarkerOptions
+import com.google.mediapipe.tasks.vision.poselandmarker.PoseLandmarker.PoseLandmarkerOptions
 
 data class Landmark(val x: Float, val y: Float, val z: Float, val visibility: Float)
 data class PoseResult(val landmarks: List<Landmark>, val inferenceMs: Long)
@@ -21,11 +22,11 @@ class PoseEngine(private val context: Context) {
 
     fun initialize(onDone: (ok: Boolean, delegate: String, error: String?) -> Unit) {
         try {
-            landmarker = build(BaseOptions.Delegate.GPU)
+            landmarker = build(Delegate.GPU)
             onDone(true, "GPU", null)
         } catch (e: Exception) {
             try {
-                landmarker = build(BaseOptions.Delegate.CPU)
+                landmarker = build(Delegate.CPU)
                 onDone(true, "CPU", null)
             } catch (e2: Exception) {
                 onDone(false, "", e2.message ?: "模型初始化失败")
@@ -33,7 +34,7 @@ class PoseEngine(private val context: Context) {
         }
     }
 
-    private fun build(delegate: BaseOptions.Delegate): PoseLandmarker {
+    private fun build(delegate: Delegate): PoseLandmarker {
         val baseOptions = BaseOptions.builder()
             .setModelAssetPath("pose_landmarker_lite.task")
             .setDelegate(delegate)
