@@ -1,1 +1,62 @@
-cGFja2FnZSBjb20uanVtcGFpLm1vY2FwCgppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5CaXRtYXAKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuQml0bWFwRmFjdG9yeQppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5NYXRyaXgKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuUmVjdAppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5ZdXZJbWFnZQppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5JbWFnZUZvcm1hdAppbXBvcnQgYW5kcm9pZHguY2FtZXJhLmNvcmUuSW1hZ2VQcm94eQppbXBvcnQgamF2YS5pby5CeXRlQXJyYXlPdXRwdXRTdHJlYW0KCi8qKiBDYW1lcmFYIFlVVl80MjBfODg4IC0+IHVwcmlnaHQgKGFuZCBvcHRpb25hbGx5IG1pcnJvcmVkKSBCaXRtYXAuICovCm9iamVjdCBJbWFnZVV0aWxzIHsKCiAgICBmdW4gdG9CaXRtYXAoaW1hZ2U6IEltYWdlUHJveHksIG1pcnJvcjogQm9vbGVhbik6IEJpdG1hcCB7CiAgICAgICAgdmFsIG52MjEgPSB5dXY0MjBUb052MjEoaW1hZ2UpCiAgICAgICAgdmFsIHl1dkltYWdlID0gWXV2SW1hZ2UobnYyMSwgSW1hZ2VGb3JtYXQuTlYyMSwgaW1hZ2Uud2lkdGgsIGltYWdlLmhlaWdodCwgbnVsbCkKICAgICAgICB2YWwgb3V0ID0gQnl0ZUFycmF5T3V0cHV0U3RyZWFtKCkKICAgICAgICB5dXZJbWFnZS5jb21wcmVzc1RvSnBlZyhSZWN0KDAsIDAsIGltYWdlLndpZHRoLCBpbWFnZS5oZWlnaHQpLCA4OCwgb3V0KQogICAgICAgIHZhbCByYXcgPSBCaXRtYXBGYWN0b3J5LmRlY29kZUJ5dGVBcnJheShvdXQudG9CeXRlQXJyYXkoKSwgMCwgb3V0LnNpemUoKSkKICAgICAgICB2YWwgbWF0cml4ID0gTWF0cml4KCkKICAgICAgICB2YWwgcm90YXRpb24gPSBpbWFnZS5pbWFnZUluZm8ucm90YXRpb25EZWdyZWVzCiAgICAgICAgaWYgKHJvdGF0aW9uICE9IDApIG1hdHJpeC5wb3N0Um90YXRlKHJvdGF0aW9uLnRvRmxvYXQoKSkKICAgICAgICBpZiAobWlycm9yKSBtYXRyaXgucG9zdFNjYWxlKC0xZiwgMWYpCiAgICAgICAgdmFsIHJlc3VsdCA9IEJpdG1hcC5jcmVhdGVCaXRtYXAocmF3LCAwLCAwLCByYXcud2lkdGgsIHJhdy5oZWlnaHQsIG1hdHJpeCwgdHJ1ZSkKICAgICAgICBpZiAocmVzdWx0ICE9IHJhdykgcmF3LnJlY3ljbGUoKQogICAgICAgIHJldHVybiByZXN1bHQKICAgIH0KCiAgICBwcml2YXRlIGZ1biB5dXY0MjBUb052MjEoaW1hZ2U6IEltYWdlUHJveHkpOiBCeXRlQXJyYXkgewogICAgICAgIHZhbCB3ID0gaW1hZ2Uud2lkdGgKICAgICAgICB2YWwgaCA9IGltYWdlLmhlaWdodAogICAgICAgIHZhbCB5U2l6ZSA9IHcgKiBoCiAgICAgICAgdmFsIG52MjEgPSBCeXRlQXJyYXkoeVNpemUgKyB5U2l6ZSAvIDIpCiAgICAgICAgdmFsIHBsYW5lcyA9IGltYWdlLnBsYW5lcwogICAgICAgIHJlcXVpcmUocGxhbmVzLnNpemUgPj0gMykgeyAiRXhwZWN0ZWQgWVVWXzQyMF84ODggcGxhbmVzIiB9CgogICAgICAgIHZhbCB5QnVmZmVyID0gcGxhbmVzWzBdLmJ1ZmZlcgogICAgICAgIHZhciBwb3MgPSAwCiAgICAgICAgZm9yIChyb3cgaW4gMCB1bnRpbCBoKSB7CiAgICAgICAgICAgIHlCdWZmZXIucG9zaXRpb24ocm93ICogcGxhbmVzWzBdLnJvd1N0cmlkZSkKICAgICAgICAgICAgeUJ1ZmZlci5nZXQobnYyMSwgcG9zLCB3KQogICAgICAgICAgICBwb3MgKz0gdwogICAgICAgIH0KCiAgICAgICAgLy8gTlYyMSBzdG9yZXMgaW50ZXJsZWF2ZWQgVixVIGFmdGVyIHRoZSBZIHBsYW5lLgogICAgICAgIHZhbCB1UGxhbmUgPSBwbGFuZXNbMV0KICAgICAgICB2YWwgdlBsYW5lID0gcGxhbmVzWzJdCiAgICAgICAgdmFsIHVCdWZmZXIgPSB1UGxhbmUuYnVmZmVyCiAgICAgICAgdmFsIHZCdWZmZXIgPSB2UGxhbmUuYnVmZmVyCiAgICAgICAgcG9zID0geVNpemUKICAgICAgICBmb3IgKHJvdyBpbiAwIHVudGlsIGggLyAyKSB7CiAgICAgICAgICAgIGZvciAoY29sIGluIDAgdW50aWwgdyAvIDIpIHsKICAgICAgICAgICAgICAgIHZCdWZmZXIucG9zaXRpb24ocm93ICogdlBsYW5lLnJvd1N0cmlkZSArIGNvbCAqIHZQbGFuZS5waXhlbFN0cmlkZSkKICAgICAgICAgICAgICAgIG52MjFbcG9zKytdID0gdkJ1ZmZlci5nZXQoKQogICAgICAgICAgICAgICAgdUJ1ZmZlci5wb3NpdGlvbihyb3cgKiB1UGxhbmUucm93U3RyaWRlICsgY29sICogdVBsYW5lLnBpeGVsU3RyaWRlKQogICAgICAgICAgICAgICAgbnYyMVtwb3MrK10gPSB1QnVmZmVyLmdldCgpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgcmV0dXJuIG52MjEKICAgIH0KfQo=
+package com.jumpai.mocap
+
+import android.graphics.Bitmap
+import android.graphics.BitmapFactory
+import android.graphics.Matrix
+import android.graphics.Rect
+import android.graphics.YuvImage
+import android.graphics.ImageFormat
+import androidx.camera.core.ImageProxy
+import java.io.ByteArrayOutputStream
+
+/** CameraX YUV_420_888 -> upright (and optionally mirrored) Bitmap. */
+object ImageUtils {
+
+    fun toBitmap(image: ImageProxy, mirror: Boolean): Bitmap {
+        val nv21 = yuv420ToNv21(image)
+        val yuvImage = YuvImage(nv21, ImageFormat.NV21, image.width, image.height, null)
+        val out = ByteArrayOutputStream()
+        yuvImage.compressToJpeg(Rect(0, 0, image.width, image.height), 88, out)
+        val raw = BitmapFactory.decodeByteArray(out.toByteArray(), 0, out.size())
+        val matrix = Matrix()
+        val rotation = image.imageInfo.rotationDegrees
+        if (rotation != 0) matrix.postRotate(rotation.toFloat())
+        if (mirror) matrix.postScale(-1f, 1f)
+        val result = Bitmap.createBitmap(raw, 0, 0, raw.width, raw.height, matrix, true)
+        if (result != raw) raw.recycle()
+        return result
+    }
+
+    private fun yuv420ToNv21(image: ImageProxy): ByteArray {
+        val w = image.width
+        val h = image.height
+        val ySize = w * h
+        val nv21 = ByteArray(ySize + ySize / 2)
+        val planes = image.planes
+        require(planes.size >= 3) { "Expected YUV_420_888 planes" }
+
+        val yBuffer = planes[0].buffer
+        var pos = 0
+        for (row in 0 until h) {
+            yBuffer.position(row * planes[0].rowStride)
+            yBuffer.get(nv21, pos, w)
+            pos += w
+        }
+
+        // NV21 stores interleaved V,U after the Y plane.
+        val uPlane = planes[1]
+        val vPlane = planes[2]
+        val uBuffer = uPlane.buffer
+        val vBuffer = vPlane.buffer
+        pos = ySize
+        for (row in 0 until h / 2) {
+            for (col in 0 until w / 2) {
+                vBuffer.position(row * vPlane.rowStride + col * vPlane.pixelStride)
+                nv21[pos++] = vBuffer.get()
+                uBuffer.position(row * uPlane.rowStride + col * uPlane.pixelStride)
+                nv21[pos++] = uBuffer.get()
+            }
+        }
+        return nv21
+    }
+}

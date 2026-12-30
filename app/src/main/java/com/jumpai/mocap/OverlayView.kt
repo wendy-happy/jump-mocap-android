@@ -1,1 +1,243 @@
-cGFja2FnZSBjb20uanVtcGFpLm1vY2FwCgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuQ2FudmFzCmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLkNvbG9yCmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLkRhc2hQYXRoRWZmZWN0CmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLlBhaW50CmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLlBvaW50RgppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5SZWN0RgppbXBvcnQgYW5kcm9pZC51dGlsLkF0dHJpYnV0ZVNldAppbXBvcnQgYW5kcm9pZC52aWV3LlZpZXcKaW1wb3J0IGtvdGxpbi5tYXRoLmNvcwppbXBvcnQga290bGluLm1hdGgubWF4CmltcG9ydCBrb3RsaW4ubWF0aC5zaW4KCmNsYXNzIE92ZXJsYXlWaWV3IEBKdm1PdmVybG9hZHMgY29uc3RydWN0b3IoCiAgICBjb250ZXh0OiBDb250ZXh0LAogICAgYXR0cnM6IEF0dHJpYnV0ZVNldD8gPSBudWxsCikgOiBWaWV3KGNvbnRleHQsIGF0dHJzKSB7CgogICAgcHJpdmF0ZSB2YWwgbGltZSA9IENvbG9yLnBhcnNlQ29sb3IoIiNCNkZGM0IiKQogICAgcHJpdmF0ZSB2YWwgY3lhbiA9IENvbG9yLnBhcnNlQ29sb3IoIiMzN0U2RTAiKQogICAgcHJpdmF0ZSB2YWwgZGltID0gQ29sb3IucGFyc2VDb2xvcigiIzZFOEE5QyIpCiAgICBwcml2YXRlIHZhbCBwYW5lbCA9IENvbG9yLnBhcnNlQ29sb3IoIiNDQzBCMTAxOCIpCiAgICBwcml2YXRlIHZhbCBhbWJlciA9IENvbG9yLnBhcnNlQ29sb3IoIiNGRkM5NEEiKQoKICAgIHByaXZhdGUgdmFsIGxpbmVQYWludCA9IFBhaW50KFBhaW50LkFOVElfQUxJQVNfRkxBRykuYXBwbHkgewogICAgICAgIHN0eWxlID0gUGFpbnQuU3R5bGUuU1RST0tFCiAgICAgICAgc3Ryb2tlQ2FwID0gUGFpbnQuQ2FwLlJPVU5ECiAgICAgICAgc3Ryb2tlSm9pbiA9IFBhaW50LkpvaW4uUk9VTkQKICAgIH0KICAgIHByaXZhdGUgdmFsIGdob3N0UGFpbnQgPSBQYWludChQYWludC5BTlRJX0FMSUFTX0ZMQUcpLmFwcGx5IHsKICAgICAgICBjb2xvciA9IGN5YW4KICAgICAgICBzdHlsZSA9IFBhaW50LlN0eWxlLlNUUk9LRQogICAgICAgIHN0cm9rZVdpZHRoID0gNGYKICAgICAgICBwYXRoRWZmZWN0ID0gRGFzaFBhdGhFZmZlY3QoZmxvYXRBcnJheU9mKDEwZiwgOGYpLCAwZikKICAgICAgICBhbHBoYSA9IDIxMAogICAgfQogICAgcHJpdmF0ZSB2YWwgam9pbnRQYWludCA9IFBhaW50KFBhaW50LkFOVElfQUxJQVNfRkxBRykuYXBwbHkgeyBzdHlsZSA9IFBhaW50LlN0eWxlLkZJTEwgfQogICAgcHJpdmF0ZSB2YWwgdGV4dFBhaW50ID0gUGFpbnQoUGFpbnQuQU5USV9BTElBU19GTEFHKS5hcHBseSB7IHRleHRBbGlnbiA9IFBhaW50LkFsaWduLkxFRlQgfQogICAgcHJpdmF0ZSB2YWwgcGlsbFBhaW50ID0gUGFpbnQoUGFpbnQuQU5USV9BTElBU19GTEFHKQoKICAgIHByaXZhdGUgdmFyIHN0YXRlOiBSZW5kZXJTdGF0ZT8gPSBudWxsCgogICAgZGF0YSBjbGFzcyBSZW5kZXJTdGF0ZSgKICAgICAgICB2YWwgZ2VvbWV0cnk6IFBvc2VHZW9tZXRyeT8sCiAgICAgICAgdmFsIGFuZ2xlczogQW5nbGVzPywKICAgICAgICB2YWwgcGhhc2U6IFBoYXNlLAogICAgICAgIHZhbCBtb2RlOiBTcG9ydE1vZGUsCiAgICAgICAgdmFsIGZwczogRmxvYXQsCiAgICAgICAgdmFsIGluZmVyZW5jZU1zOiBMb25nLAogICAgICAgIHZhbCBkZWxlZ2F0ZTogU3RyaW5nLAogICAgICAgIHZhbCB0YWtlb2ZmV2luZG93TXM6IExvbmcsCiAgICAgICAgdmFsIGZsaWdodE1zOiBMb25nLAogICAgICAgIHZhbCBjYWRlbmNlOiBJbnQsCiAgICAgICAgdmFsIHNob3dHaG9zdDogQm9vbGVhbiwKICAgICAgICB2YWwgaW1nVzogSW50LAogICAgICAgIHZhbCBpbWdIOiBJbnQsCiAgICAgICAgdmFsIG1pcnJvclg6IEJvb2xlYW4sCiAgICAgICAgdmFsIHJlcG9ydDogUmVwUmVwb3J0PwogICAgKQoKICAgIGZ1biByZW5kZXIoczogUmVuZGVyU3RhdGUpIHsKICAgICAgICBzdGF0ZSA9IHMKICAgICAgICBpbnZhbGlkYXRlKCkKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25EcmF3KGNhbnZhczogQ2FudmFzKSB7CiAgICAgICAgc3VwZXIub25EcmF3KGNhbnZhcykKICAgICAgICB2YWwgcyA9IHN0YXRlID86IHJldHVybgogICAgICAgIHZhbCB3ID0gd2lkdGgudG9GbG9hdCgpCiAgICAgICAgdmFsIGggPSBoZWlnaHQudG9GbG9hdCgpCiAgICAgICAgaWYgKHMuaW1nVyA8PSAwIHx8IHMuaW1nSCA8PSAwKSByZXR1cm4KCiAgICAgICAgLy8gU2FtZSBjZW50ZXItY3JvcCB0cmFuc2Zvcm0gYXMgUHJldmlld1ZpZXcgc2NhbGVUeXBlPUZJTExfQ0VOVEVSCiAgICAgICAgdmFsIHNjYWxlID0gbWF4KHcgLyBzLmltZ1cudG9GbG9hdCgpLCBoIC8gcy5pbWdILnRvRmxvYXQoKSkKICAgICAgICB2YWwgb3ggPSAodyAtIHMuaW1nVyAqIHNjYWxlKSAvIDJmCiAgICAgICAgdmFsIG95ID0gKGggLSBzLmltZ0ggKiBzY2FsZSkgLyAyZgoKICAgICAgICBmdW4gbWFwKHA6IEpvaW50UG9pbnQpOiBQb2ludEYgewogICAgICAgICAgICB2YXIgeCA9IHAueCAqIHMuaW1nVwogICAgICAgICAgICB2YWwgeSA9IHAueSAqIHMuaW1nSAogICAgICAgICAgICBpZiAocy5taXJyb3JYKSB4ID0gcy5pbWdXIC0geAogICAgICAgICAgICByZXR1cm4gUG9pbnRGKG94ICsgeCAqIHNjYWxlLCBveSArIHkgKiBzY2FsZSkKICAgICAgICB9CgogICAgICAgIHZhbCBnID0gcy5nZW9tZXRyeQogICAgICAgIGlmIChnICE9IG51bGwgJiYgcy5hbmdsZXMgIT0gbnVsbCkgewogICAgICAgICAgICBkcmF3R2hvc3QoY2FudmFzLCBnLCA6Om1hcCwgcy5zaG93R2hvc3QpCgogICAgICAgICAgICAvLyBEaW0gc2Vjb25kYXJ5IHNpZGUKICAgICAgICAgICAgbGluZVBhaW50LmNvbG9yID0gZGltCiAgICAgICAgICAgIGxpbmVQYWludC5zdHJva2VXaWR0aCA9IDRmCiAgICAgICAgICAgIGxpbmUoY2FudmFzLCBtYXAoZy5vdGhlclNob3VsZGVyKSwgbWFwKGcub3RoZXJIaXApKQogICAgICAgICAgICBsaW5lKGNhbnZhcywgbWFwKGcub3RoZXJIaXApLCBtYXAoZy5vdGhlcktuZWUpKQogICAgICAgICAgICBsaW5lKGNhbnZhcywgbWFwKGcub3RoZXJLbmVlKSwgbWFwKGcub3RoZXJBbmtsZSkpCgogICAgICAgICAgICAvLyBNZWFzdXJlZCBzaWRlIHNrZWxldG9uIChuZW9uIGdsb3cpCiAgICAgICAgICAgIGxpbmVQYWludC5jb2xvciA9IGxpbWUKICAgICAgICAgICAgbGluZVBhaW50LnN0cm9rZVdpZHRoID0gMTFmCiAgICAgICAgICAgIGxpbmVQYWludC5hbHBoYSA9IDU1CiAgICAgICAgICAgIGRyYXdNYWluU2tlbGV0b24oY2FudmFzLCBnLCA6Om1hcCkKICAgICAgICAgICAgbGluZVBhaW50LnN0cm9rZVdpZHRoID0gNWYKICAgICAgICAgICAgbGluZVBhaW50LmFscGhhID0gMjU1CiAgICAgICAgICAgIGRyYXdNYWluU2tlbGV0b24oY2FudmFzLCBnLCA6Om1hcCkKCiAgICAgICAgICAgIHZhbCBqb2ludHMgPSBsaXN0T2YoZy5zaG91bGRlciwgZy5oaXAsIGcua25lZSwgZy5hbmtsZSwgZy5mb290LCBnLmVsYm93KQogICAgICAgICAgICBmb3IgKGogaW4gam9pbnRzKSB7CiAgICAgICAgICAgICAgICB2YWwgcCA9IG1hcChqKQogICAgICAgICAgICAgICAgam9pbnRQYWludC5jb2xvciA9IENvbG9yLldISVRFCiAgICAgICAgICAgICAgICBjYW52YXMuZHJhd0NpcmNsZShwLngsIHAueSwgNmYsIGpvaW50UGFpbnQpCiAgICAgICAgICAgICAgICBqb2ludFBhaW50LmNvbG9yID0gbGltZQogICAgICAgICAgICAgICAgY2FudmFzLmRyYXdDaXJjbGUocC54LCBwLnksIDMuNWYsIGpvaW50UGFpbnQpCiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIHZhbCBhID0gcy5hbmdsZXMKICAgICAgICAgICAgZHJhd1BpbGwoY2FudmFzLCBtYXAoZy5oaXApLnggKyAxNGYsIG1hcChnLmhpcCkueSAtIDM0ZiwgIuWxlemriyAlLjFmwrAiLmZvcm1hdChhLmhpcCksIGxpbWUpCiAgICAgICAgICAgIGRyYXdQaWxsKGNhbnZhcywgbWFwKGcua25lZSkueCArIDE0ZiwgbWFwKGcua25lZSkueSAtIDE2ZiwgIuiGnei5rOS8uCAlLjFmwrAiLmZvcm1hdChhLmtuZWUpLCBhbWJlcikKICAgICAgICAgICAgZHJhd1BpbGwoY2FudmFzLCBtYXAoZy5hbmtsZSkueCArIDE0ZiwgbWFwKGcuYW5rbGUpLnkgLSAxNmYsICLouJ3ouazkvLggJS4xZsKwIi5mb3JtYXQoYS5hbmtsZSksIGN5YW4pCiAgICAgICAgfQoKICAgICAgICBkcmF3SHVkKGNhbnZhcywgcywgdywgaCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBkcmF3TWFpblNrZWxldG9uKGNhbnZhczogQ2FudmFzLCBnOiBQb3NlR2VvbWV0cnksIG1hcDogKEpvaW50UG9pbnQpIC0+IFBvaW50RikgewogICAgICAgIGxpbmUoY2FudmFzLCBtYXAoZy5zaG91bGRlciksIG1hcChnLmhpcCkpCiAgICAgICAgbGluZShjYW52YXMsIG1hcChnLmhpcCksIG1hcChnLmtuZWUpKQogICAgICAgIGxpbmUoY2FudmFzLCBtYXAoZy5rbmVlKSwgbWFwKGcuYW5rbGUpKQogICAgICAgIGxpbmUoY2FudmFzLCBtYXAoZy5hbmtsZSksIG1hcChnLmZvb3QpKQogICAgICAgIGxpbmUoY2FudmFzLCBtYXAoZy5zaG91bGRlciksIG1hcChnLmVsYm93KSkKICAgICAgICBsaW5lKGNhbnZhcywgbWFwKGcuZWxib3cpLCBtYXAoZy53cmlzdCkpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gbGluZShjYW52YXM6IENhbnZhcywgYTogUG9pbnRGLCBiOiBQb2ludEYpIHsKICAgICAgICBjYW52YXMuZHJhd0xpbmUoYS54LCBhLnksIGIueCwgYi55LCBsaW5lUGFpbnQpCiAgICB9CgogICAgLyoqIFN0YW5kYXJkIHRha2VvZmYgcG9zdHVyZSBnaG9zdCwgYWxpZ25lZCBhdCB0aGUgbWVhc3VyZWQgaGlwIHVzaW5nIHRoZSBhdGhsZXRlJ3MgbGltYiBsZW5ndGhzLiAqLwogICAgcHJpdmF0ZSBmdW4gZHJhd0dob3N0KAogICAgICAgIGNhbnZhczogQ2FudmFzLAogICAgICAgIGc6IFBvc2VHZW9tZXRyeSwKICAgICAgICBtYXA6IChKb2ludFBvaW50KSAtPiBQb2ludEYsCiAgICAgICAgZW5hYmxlZDogQm9vbGVhbgogICAgKSB7CiAgICAgICAgaWYgKCFlbmFibGVkKSByZXR1cm4KICAgICAgICB2YWwgYXNwZWN0ID0gZy5hc3BlY3QKICAgICAgICB2YWwgbHMgPSBzZWdtZW50TGVuZ3RoKGcuaGlwLCBnLnNob3VsZGVyLCBhc3BlY3QpCiAgICAgICAgdmFsIGx0ID0gc2VnbWVudExlbmd0aChnLmhpcCwgZy5rbmVlLCBhc3BlY3QpCiAgICAgICAgdmFsIGxzaCA9IHNlZ21lbnRMZW5ndGgoZy5rbmVlLCBnLmFua2xlLCBhc3BlY3QpCiAgICAgICAgdmFsIGxhID0gc2VnbWVudExlbmd0aChnLnNob3VsZGVyLCBnLmVsYm93LCBhc3BlY3QpCiAgICAgICAgaWYgKGxzIDwgMWUtNGYgfHwgbHQgPCAxZS00ZikgcmV0dXJuCgogICAgICAgIC8vIENhbm9uaWNhbCBmYWNpbmctcmlnaHQgYW5nbGVzIGRlcml2ZWQgZnJvbSBzdGFuZGFyZCB0ZWFjaGluZyB2YWx1ZXMKICAgICAgICB2YWwgdHJ1bmsgPSAtOTAuMCArIDE4LjAgICAgICAgICAgICAvLyAxOMKwIGZvcndhcmQgdHJ1bmsgbGVhbgogICAgICAgIHZhbCB0aGlnaCA9IHRydW5rICsgMTcwLjAgICAgICAgICAgIC8vIGhpcCBleHRlbnNpb24gMTcwwrAKICAgICAgICB2YWwgc2hhbmsgPSB0aGlnaCAtIDUuMCAgICAgICAgICAgICAvLyBrbmVlIGV4dGVuc2lvbiAxNzXCsAogICAgICAgIHZhbCB1cHBlckFybSA9ICh0cnVuayArIDE4MC4wKSAtIDE1NS4wIC8vIGFybSBzd2luZyAxNTXCsAoKICAgICAgICBmdW4gYXQoYW5nbGVEZWc6IERvdWJsZSwgbGVuOiBGbG9hdCkgPQogICAgICAgICAgICBKb2ludFBvaW50KGNvcyhNYXRoLnRvUmFkaWFucyhhbmdsZURlZykpLnRvRmxvYXQoKSAqIGxlbiwgc2luKE1hdGgudG9SYWRpYW5zKGFuZ2xlRGVnKSkudG9GbG9hdCgpICogbGVuLCAxZikKCiAgICAgICAgdmFsIHMwID0gYXQodHJ1bmssIGxzKQogICAgICAgIHZhbCBrMCA9IGF0KHRoaWdoLCBsdCkKICAgICAgICB2YWwgYTAgPSBKb2ludFBvaW50KGswLnggKyBhdChzaGFuaywgbHNoKS54LCBrMC55ICsgYXQoc2hhbmssIGxzaCkueSwgMWYpCiAgICAgICAgdmFsIGUwID0gSm9pbnRQb2ludChzMC54ICsgYXQodXBwZXJBcm0sIGxhKS54LCBzMC55ICsgYXQodXBwZXJBcm0sIGxhKS55LCAxZikKICAgICAgICB2YWwgdzAgPSBKb2ludFBvaW50KGUwLnggKyBhdCh1cHBlckFybSwgbGEpLngsIGUwLnkgKyBhdCh1cHBlckFybSwgbGEpLnksIDFmKQoKICAgICAgICB2YWwgZGlyID0gaWYgKGcuc2hvdWxkZXIueCA+PSBnLmhpcC54KSAxZiBlbHNlIC0xZgogICAgICAgIGZ1biBzaGlmdChwOiBKb2ludFBvaW50KSA9IEpvaW50UG9pbnQoZy5oaXAueCArIHAueCAqIGRpciwgZy5oaXAueSArIHAueSwgMWYpCgogICAgICAgIHZhbCBwdHMgPSBsaXN0T2YobWFwKHNoaWZ0KHMwKSksIG1hcChnLmhpcCksIG1hcChzaGlmdChrMCkpLCBtYXAoc2hpZnQoYTApKSwgbWFwKHNoaWZ0KGUwKSksIG1hcChzaGlmdCh3MCkpKQogICAgICAgIGNhbnZhcy5kcmF3TGluZShwdHNbMF0ueCwgcHRzWzBdLnksIHB0c1sxXS54LCBwdHNbMV0ueSwgZ2hvc3RQYWludCkKICAgICAgICBjYW52YXMuZHJhd0xpbmUocHRzWzFdLngsIHB0c1sxXS55LCBwdHNbMl0ueCwgcHRzWzJdLnksIGdob3N0UGFpbnQpCiAgICAgICAgY2FudmFzLmRyYXdMaW5lKHB0c1syXS54LCBwdHNbMl0ueSwgcHRzWzNdLngsIHB0c1szXS55LCBnaG9zdFBhaW50KQogICAgICAgIGNhbnZhcy5kcmF3TGluZShwdHNbMF0ueCwgcHRzWzBdLnksIHB0c1s0XS54LCBwdHNbNF0ueSwgZ2hvc3RQYWludCkKICAgICAgICBjYW52YXMuZHJhd0xpbmUocHRzWzRdLngsIHB0c1s0XS55LCBwdHNbNV0ueCwgcHRzWzVdLnksIGdob3N0UGFpbnQpCiAgICAgICAgZm9yIChwIGluIGxpc3RPZihwdHNbMF0sIHB0c1syXSwgcHRzWzNdKSkgewogICAgICAgICAgICBqb2ludFBhaW50LmNvbG9yID0gY3lhbgogICAgICAgICAgICBjYW52YXMuZHJhd0NpcmNsZShwLngsIHAueSwgNWYsIGpvaW50UGFpbnQpCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIGRyYXdQaWxsKGNhbnZhczogQ2FudmFzLCB4OiBGbG9hdCwgeTogRmxvYXQsIHRleHQ6IFN0cmluZywgYWNjZW50OiBJbnQpIHsKICAgICAgICB0ZXh0UGFpbnQudGV4dFNpemUgPSAyOGYKICAgICAgICB0ZXh0UGFpbnQuY29sb3IgPSBDb2xvci5XSElURQogICAgICAgIHZhbCB0dyA9IHRleHRQYWludC5tZWFzdXJlVGV4dCh0ZXh0KQogICAgICAgIHZhbCByID0gUmVjdEYoeCwgeSwgeCArIHR3ICsgMjZmLCB5ICsgNDhmKQogICAgICAgIHBpbGxQYWludC5jb2xvciA9IHBhbmVsCiAgICAgICAgY2FudmFzLmRyYXdSb3VuZFJlY3QociwgMTRmLCAxNGYsIHBpbGxQYWludCkKICAgICAgICBsaW5lUGFpbnQuY29sb3IgPSBhY2NlbnQKICAgICAgICBsaW5lUGFpbnQuc3Ryb2tlV2lkdGggPSAyLjVmCiAgICAgICAgbGluZVBhaW50LmFscGhhID0gMjMwCiAgICAgICAgY2FudmFzLmRyYXdSb3VuZFJlY3QociwgMTRmLCAxNGYsIGxpbmVQYWludCkKICAgICAgICBsaW5lUGFpbnQuYWxwaGEgPSAyNTUKICAgICAgICBjYW52YXMuZHJhd1RleHQodGV4dCwgeCArIDEzZiwgeSArIDMzZiwgdGV4dFBhaW50KQogICAgfQoKICAgIHByaXZhdGUgZnVuIGRyYXdIdWQoY2FudmFzOiBDYW52YXMsIHM6IFJlbmRlclN0YXRlLCB3OiBGbG9hdCwgaDogRmxvYXQpIHsKICAgICAgICAvLyBUb3Agc3RhdHVzIHN0cmlwCiAgICAgICAgcGlsbFBhaW50LmNvbG9yID0gQ29sb3IucGFyc2VDb2xvcigiI0IzMEIxMDE4IikKICAgICAgICBjYW52YXMuZHJhd1JvdW5kUmVjdChSZWN0RigxNmYsIDE2ZiwgdyAtIDE2ZiwgOTJmKSwgMTZmLCAxNmYsIHBpbGxQYWludCkKCiAgICAgICAgdGV4dFBhaW50LnRleHRTaXplID0gMjRmCiAgICAgICAgdGV4dFBhaW50LmNvbG9yID0gY3lhbgogICAgICAgIGNhbnZhcy5kcmF3VGV4dCgiJXMgwrcgJS4wZiBGUFMgwrcgJWRtcyDCtyAlcyIuZm9ybWF0KHMubW9kZS5sYWJlbCwgcy5mcHMsIHMuaW5mZXJlbmNlTXMsIHMuZGVsZWdhdGUpLCAzMGYsIDQ2ZiwgdGV4dFBhaW50KQoKICAgICAgICB0ZXh0UGFpbnQuY29sb3IgPSBzLnBoYXNlLmNvbG9yCiAgICAgICAgdGV4dFBhaW50LnRleHRTaXplID0gMjZmCiAgICAgICAgY2FudmFzLmRyYXdUZXh0KHMucGhhc2UubGFiZWwsIDMwZiwgNzhmLCB0ZXh0UGFpbnQpCgogICAgICAgIHRleHRQYWludC50ZXh0QWxpZ24gPSBhbmRyb2lkLmdyYXBoaWNzLlBhaW50LkFsaWduLlJJR0hUCiAgICAgICAgdGV4dFBhaW50LmNvbG9yID0gbGltZQogICAgICAgIHRleHRQYWludC50ZXh0U2l6ZSA9IDIyZgogICAgICAgIGNhbnZhcy5kcmF3VGV4dChpZiAocy5zaG93R2hvc3QpICLlrp7mtYsgdnMg5qCH5YeG5Y+g5b2xIE9OIiBlbHNlICLmoIflh4blj6DlvbEgT0ZGIiwgdyAtIDMwZiwgNDZmLCB0ZXh0UGFpbnQpCiAgICAgICAgdGV4dFBhaW50LnRleHRBbGlnbiA9IGFuZHJvaWQuZ3JhcGhpY3MuUGFpbnQuQWxpZ24uTEVGVAoKICAgICAgICAvLyBCb3R0b20gbWV0cmljIGNoaXBzCiAgICAgICAgdmFsIGNoaXBzID0gQXJyYXlMaXN0PFBhaXI8U3RyaW5nLCBJbnQ+PigpCiAgICAgICAgaWYgKHMubW9kZSA9PSBTcG9ydE1vZGUuTE9OR19KVU1QKSB7CiAgICAgICAgICAgIGNoaXBzLmFkZCgi6Lms5Ly4ICVkbXMiLmZvcm1hdChpZiAocy50YWtlb2ZmV2luZG93TXMgPiAwKSBzLnRha2VvZmZXaW5kb3dNcyBlbHNlIDI4MEwpIHRvIGxpbWUpCiAgICAgICAgICAgIGNoaXBzLmFkZCgi6IW+56m6ICVkbXMiLmZvcm1hdChzLmZsaWdodE1zKSB0byBjeWFuKQogICAgICAgICAgICBzLnJlcG9ydD8ubGV0IHsgY2hpcHMuYWRkKCLor4TliIYgJHtpdC5zY29yZX0gwrcg5Y+C6ICDICske2l0LmVzdGltYXRlZEdhaW5DbX1jbSIgdG8gYW1iZXIpIH0KICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBjaGlwcy5hZGQoIuasoeaVsCAke3MuY2FkZW5jZSAvIDZ9IiB0byBsaW1lKQogICAgICAgICAgICBjaGlwcy5hZGQoIuiKguWljyAke3MuY2FkZW5jZX0vbWluIiB0byBjeWFuKQogICAgICAgIH0KICAgICAgICB2YXIgY3ggPSAxNmYKICAgICAgICB2YWwgY3kgPSBoIC0gOTZmCiAgICAgICAgZm9yICgobGFiZWwsIGNvbG9yKSBpbiBjaGlwcykgewogICAgICAgICAgICB0ZXh0UGFpbnQudGV4dFNpemUgPSAyNGYKICAgICAgICAgICAgdmFsIHR3ID0gdGV4dFBhaW50Lm1lYXN1cmVUZXh0KGxhYmVsKQogICAgICAgICAgICB2YWwgciA9IFJlY3RGKGN4LCBjeSwgY3ggKyB0dyArIDI4ZiwgY3kgKyA1MmYpCiAgICAgICAgICAgIHBpbGxQYWludC5jb2xvciA9IHBhbmVsCiAgICAgICAgICAgIGNhbnZhcy5kcmF3Um91bmRSZWN0KHIsIDE0ZiwgMTRmLCBwaWxsUGFpbnQpCiAgICAgICAgICAgIGxpbmVQYWludC5jb2xvciA9IGNvbG9yCiAgICAgICAgICAgIGxpbmVQYWludC5zdHJva2VXaWR0aCA9IDJmCiAgICAgICAgICAgIGNhbnZhcy5kcmF3Um91bmRSZWN0KHIsIDE0ZiwgMTRmLCBsaW5lUGFpbnQpCiAgICAgICAgICAgIHRleHRQYWludC5jb2xvciA9IENvbG9yLldISVRFCiAgICAgICAgICAgIGNhbnZhcy5kcmF3VGV4dChsYWJlbCwgY3ggKyAxNGYsIGN5ICsgMzVmLCB0ZXh0UGFpbnQpCiAgICAgICAgICAgIGN4ICs9IHIud2lkdGgoKSArIDEyZgogICAgICAgIH0KICAgIH0KfQo=
+package com.jumpai.mocap
+
+import android.content.Context
+import android.graphics.Canvas
+import android.graphics.Color
+import android.graphics.DashPathEffect
+import android.graphics.Paint
+import android.graphics.PointF
+import android.graphics.RectF
+import android.util.AttributeSet
+import android.view.View
+import kotlin.math.cos
+import kotlin.math.max
+import kotlin.math.sin
+
+class OverlayView @JvmOverloads constructor(
+    context: Context,
+    attrs: AttributeSet? = null
+) : View(context, attrs) {
+
+    private val lime = Color.parseColor("#B6FF3B")
+    private val cyan = Color.parseColor("#37E6E0")
+    private val dim = Color.parseColor("#6E8A9C")
+    private val panel = Color.parseColor("#CC0B1018")
+    private val amber = Color.parseColor("#FFC94A")
+
+    private val linePaint = Paint(Paint.ANTI_ALIAS_FLAG).apply {
+        style = Paint.Style.STROKE
+        strokeCap = Paint.Cap.ROUND
+        strokeJoin = Paint.Join.ROUND
+    }
+    private val ghostPaint = Paint(Paint.ANTI_ALIAS_FLAG).apply {
+        color = cyan
+        style = Paint.Style.STROKE
+        strokeWidth = 4f
+        pathEffect = DashPathEffect(floatArrayOf(10f, 8f), 0f)
+        alpha = 210
+    }
+    private val jointPaint = Paint(Paint.ANTI_ALIAS_FLAG).apply { style = Paint.Style.FILL }
+    private val textPaint = Paint(Paint.ANTI_ALIAS_FLAG).apply { textAlign = Paint.Align.LEFT }
+    private val pillPaint = Paint(Paint.ANTI_ALIAS_FLAG)
+
+    private var state: RenderState? = null
+
+    data class RenderState(
+        val geometry: PoseGeometry?,
+        val angles: Angles?,
+        val phase: Phase,
+        val mode: SportMode,
+        val fps: Float,
+        val inferenceMs: Long,
+        val delegate: String,
+        val takeoffWindowMs: Long,
+        val flightMs: Long,
+        val cadence: Int,
+        val showGhost: Boolean,
+        val imgW: Int,
+        val imgH: Int,
+        val mirrorX: Boolean,
+        val report: RepReport?
+    )
+
+    fun render(s: RenderState) {
+        state = s
+        invalidate()
+    }
+
+    override fun onDraw(canvas: Canvas) {
+        super.onDraw(canvas)
+        val s = state ?: return
+        val w = width.toFloat()
+        val h = height.toFloat()
+        if (s.imgW <= 0 || s.imgH <= 0) return
+
+        // Same center-crop transform as PreviewView scaleType=FILL_CENTER
+        val scale = max(w / s.imgW.toFloat(), h / s.imgH.toFloat())
+        val ox = (w - s.imgW * scale) / 2f
+        val oy = (h - s.imgH * scale) / 2f
+
+        fun map(p: JointPoint): PointF {
+            var x = p.x * s.imgW
+            val y = p.y * s.imgH
+            if (s.mirrorX) x = s.imgW - x
+            return PointF(ox + x * scale, oy + y * scale)
+        }
+
+        val g = s.geometry
+        if (g != null && s.angles != null) {
+            drawGhost(canvas, g, ::map, s.showGhost)
+
+            // Dim secondary side
+            linePaint.color = dim
+            linePaint.strokeWidth = 4f
+            line(canvas, map(g.otherShoulder), map(g.otherHip))
+            line(canvas, map(g.otherHip), map(g.otherKnee))
+            line(canvas, map(g.otherKnee), map(g.otherAnkle))
+
+            // Measured side skeleton (neon glow)
+            linePaint.color = lime
+            linePaint.strokeWidth = 11f
+            linePaint.alpha = 55
+            drawMainSkeleton(canvas, g, ::map)
+            linePaint.strokeWidth = 5f
+            linePaint.alpha = 255
+            drawMainSkeleton(canvas, g, ::map)
+
+            val joints = listOf(g.shoulder, g.hip, g.knee, g.ankle, g.foot, g.elbow)
+            for (j in joints) {
+                val p = map(j)
+                jointPaint.color = Color.WHITE
+                canvas.drawCircle(p.x, p.y, 6f, jointPaint)
+                jointPaint.color = lime
+                canvas.drawCircle(p.x, p.y, 3.5f, jointPaint)
+            }
+
+            val a = s.angles
+            drawPill(canvas, map(g.hip).x + 14f, map(g.hip).y - 34f, "展髋 %.1f°".format(a.hip), lime)
+            drawPill(canvas, map(g.knee).x + 14f, map(g.knee).y - 16f, "膝蹬伸 %.1f°".format(a.knee), amber)
+            drawPill(canvas, map(g.ankle).x + 14f, map(g.ankle).y - 16f, "踝蹬伸 %.1f°".format(a.ankle), cyan)
+        }
+
+        drawHud(canvas, s, w, h)
+    }
+
+    private fun drawMainSkeleton(canvas: Canvas, g: PoseGeometry, map: (JointPoint) -> PointF) {
+        line(canvas, map(g.shoulder), map(g.hip))
+        line(canvas, map(g.hip), map(g.knee))
+        line(canvas, map(g.knee), map(g.ankle))
+        line(canvas, map(g.ankle), map(g.foot))
+        line(canvas, map(g.shoulder), map(g.elbow))
+        line(canvas, map(g.elbow), map(g.wrist))
+    }
+
+    private fun line(canvas: Canvas, a: PointF, b: PointF) {
+        canvas.drawLine(a.x, a.y, b.x, b.y, linePaint)
+    }
+
+    /** Standard takeoff posture ghost, aligned at the measured hip using the athlete's limb lengths. */
+    private fun drawGhost(
+        canvas: Canvas,
+        g: PoseGeometry,
+        map: (JointPoint) -> PointF,
+        enabled: Boolean
+    ) {
+        if (!enabled) return
+        val aspect = g.aspect
+        val ls = segmentLength(g.hip, g.shoulder, aspect)
+        val lt = segmentLength(g.hip, g.knee, aspect)
+        val lsh = segmentLength(g.knee, g.ankle, aspect)
+        val la = segmentLength(g.shoulder, g.elbow, aspect)
+        if (ls < 1e-4f || lt < 1e-4f) return
+
+        // Canonical facing-right angles derived from standard teaching values
+        val trunk = -90.0 + 18.0            // 18° forward trunk lean
+        val thigh = trunk + 170.0           // hip extension 170°
+        val shank = thigh - 5.0             // knee extension 175°
+        val upperArm = (trunk + 180.0) - 155.0 // arm swing 155°
+
+        fun at(angleDeg: Double, len: Float) =
+            JointPoint(cos(Math.toRadians(angleDeg)).toFloat() * len, sin(Math.toRadians(angleDeg)).toFloat() * len, 1f)
+
+        val s0 = at(trunk, ls)
+        val k0 = at(thigh, lt)
+        val a0 = JointPoint(k0.x + at(shank, lsh).x, k0.y + at(shank, lsh).y, 1f)
+        val e0 = JointPoint(s0.x + at(upperArm, la).x, s0.y + at(upperArm, la).y, 1f)
+        val w0 = JointPoint(e0.x + at(upperArm, la).x, e0.y + at(upperArm, la).y, 1f)
+
+        val dir = if (g.shoulder.x >= g.hip.x) 1f else -1f
+        fun shift(p: JointPoint) = JointPoint(g.hip.x + p.x * dir, g.hip.y + p.y, 1f)
+
+        val pts = listOf(map(shift(s0)), map(g.hip), map(shift(k0)), map(shift(a0)), map(shift(e0)), map(shift(w0)))
+        canvas.drawLine(pts[0].x, pts[0].y, pts[1].x, pts[1].y, ghostPaint)
+        canvas.drawLine(pts[1].x, pts[1].y, pts[2].x, pts[2].y, ghostPaint)
+        canvas.drawLine(pts[2].x, pts[2].y, pts[3].x, pts[3].y, ghostPaint)
+        canvas.drawLine(pts[0].x, pts[0].y, pts[4].x, pts[4].y, ghostPaint)
+        canvas.drawLine(pts[4].x, pts[4].y, pts[5].x, pts[5].y, ghostPaint)
+        for (p in listOf(pts[0], pts[2], pts[3])) {
+            jointPaint.color = cyan
+            canvas.drawCircle(p.x, p.y, 5f, jointPaint)
+        }
+    }
+
+    private fun drawPill(canvas: Canvas, x: Float, y: Float, text: String, accent: Int) {
+        textPaint.textSize = 28f
+        textPaint.color = Color.WHITE
+        val tw = textPaint.measureText(text)
+        val r = RectF(x, y, x + tw + 26f, y + 48f)
+        pillPaint.color = panel
+        canvas.drawRoundRect(r, 14f, 14f, pillPaint)
+        linePaint.color = accent
+        linePaint.strokeWidth = 2.5f
+        linePaint.alpha = 230
+        canvas.drawRoundRect(r, 14f, 14f, linePaint)
+        linePaint.alpha = 255
+        canvas.drawText(text, x + 13f, y + 33f, textPaint)
+    }
+
+    private fun drawHud(canvas: Canvas, s: RenderState, w: Float, h: Float) {
+        // Top status strip
+        pillPaint.color = Color.parseColor("#B30B1018")
+        canvas.drawRoundRect(RectF(16f, 16f, w - 16f, 92f), 16f, 16f, pillPaint)
+
+        textPaint.textSize = 24f
+        textPaint.color = cyan
+        canvas.drawText("%s · %.0f FPS · %dms · %s".format(s.mode.label, s.fps, s.inferenceMs, s.delegate), 30f, 46f, textPaint)
+
+        textPaint.color = s.phase.color
+        textPaint.textSize = 26f
+        canvas.drawText(s.phase.label, 30f, 78f, textPaint)
+
+        textPaint.textAlign = android.graphics.Paint.Align.RIGHT
+        textPaint.color = lime
+        textPaint.textSize = 22f
+        canvas.drawText(if (s.showGhost) "实测 vs 标准叠影 ON" else "标准叠影 OFF", w - 30f, 46f, textPaint)
+        textPaint.textAlign = android.graphics.Paint.Align.LEFT
+
+        // Bottom metric chips
+        val chips = ArrayList<Pair<String, Int>>()
+        if (s.mode == SportMode.LONG_JUMP) {
+            chips.add("蹬伸 %dms".format(if (s.takeoffWindowMs > 0) s.takeoffWindowMs else 280L) to lime)
+            chips.add("腾空 %dms".format(s.flightMs) to cyan)
+            s.report?.let { chips.add("评分 ${it.score} · 参考 +${it.estimatedGainCm}cm" to amber) }
+        } else {
+            chips.add("次数 ${s.cadence / 6}" to lime)
+            chips.add("节奏 ${s.cadence}/min" to cyan)
+        }
+        var cx = 16f
+        val cy = h - 96f
+        for ((label, color) in chips) {
+            textPaint.textSize = 24f
+            val tw = textPaint.measureText(label)
+            val r = RectF(cx, cy, cx + tw + 28f, cy + 52f)
+            pillPaint.color = panel
+            canvas.drawRoundRect(r, 14f, 14f, pillPaint)
+            linePaint.color = color
+            linePaint.strokeWidth = 2f
+            canvas.drawRoundRect(r, 14f, 14f, linePaint)
+            textPaint.color = Color.WHITE
+            canvas.drawText(label, cx + 14f, cy + 35f, textPaint)
+            cx += r.width() + 12f
+        }
+    }
+}

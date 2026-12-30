@@ -1,1 +1,340 @@
-cGFja2FnZSBjb20uanVtcGFpLm1vY2FwCgppbXBvcnQga290bGluLm1hdGguYWJzCmltcG9ydCBrb3RsaW4ubWF0aC5hY29zCmltcG9ydCBrb3RsaW4ubWF0aC5oeXBvdAppbXBvcnQga290bGluLm1hdGgucm91bmRUb0ludAppbXBvcnQga290bGluLm1hdGguc3FydAoKZW51bSBjbGFzcyBTcG9ydE1vZGUodmFsIGxhYmVsOiBTdHJpbmcpIHsKICAgIExPTkdfSlVNUCgi56uL5a6a6Lez6L+cIiksCiAgICBSVU5OSU5HKCLot5HmraUiKSwKICAgIFJPUEVfU0tJUCgi6Lez57uzIikKfQoKZW51bSBjbGFzcyBQaGFzZSh2YWwgbGFiZWw6IFN0cmluZywgdmFsIGNvbG9yOiBJbnQpIHsKICAgIFJFQURZKCLlvoXmnLogwrcg6K+356uZ5a6aIiwgMHhGRjM3RTZFMC50b0ludCgpKSwKICAgIENST1VDSCgi5LiL6Lmy6aKE5pGGIiwgMHhGRkZGQzk0QS50b0ludCgpKSwKICAgIFRBS0VPRkYoIui1t+i3syDCtyDmipMgMC4yOHMiLCAweEZGQjZGRjNCLnRvSW50KCkpLAogICAgRkxJR0hUKCLohb7nqboiLCAweEZGN0NDNEZGLnRvSW50KCkpLAogICAgTEFORElORygi6JC95ZywIMK3IOaKpeWRiuW3sueUn+aIkCIsIDB4RkZGRjdBN0EudG9JbnQoKSkKfQoKZGF0YSBjbGFzcyBBbmdsZXMoCiAgICB2YWwgaGlwOiBGbG9hdCwgICAgICAgIC8vIOWxlemri+inku+8mui6r+W5si3lpKfohb/vvIzotormjqXov5EgMTgwwrAg6KGo56S66auL6YOo5omT5byA6LaK5YWF5YiGCiAgICB2YWwga25lZTogRmxvYXQsICAgICAgIC8vIOiGnei5rOS8uOinku+8muWkp+iFvy3lsI/ohb/vvIwxODDCsCDkuLrlrozlhajkvLjnm7QKICAgIHZhbCBhbmtsZTogRmxvYXQsICAgICAgLy8g6Lid6Lms5Ly46KeS77ya5bCP6IW/LeiEmuaOjAogICAgdmFsIHRydW5rTGVhbjogRmxvYXQsICAvLyDouq/lubLliY3lgL7op5LvvIjnm7jlr7nnq5bnm7Tnur/vvIkKICAgIHZhbCBhcm1Td2luZzogRmxvYXQsICAgLy8g5pGG6IeC6KeS77ya6Lqv5bmyLeS4iuiHggogICAgdmFsIHNpZGU6IFN0cmluZyAgICAgICAvLyDlvZPliY3ph4fnlKjouqvkvZPkvqcKKSB7CiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICAvLyDkvZPogrLmlZnlrablj4LogIPlgLzvvIjpnZ7nu53lr7nmoIflh4bvvIzku4XkvZzliqjkvZzlr7nmoIfvvIkKICAgICAgICB2YWwgU1RBTkRBUkQgPSBBbmdsZXMoMTcwZiwgMTc1ZiwgMTY1ZiwgMThmLCAxNTVmLCAi5qCH5YeGIikKICAgIH0KfQoKZGF0YSBjbGFzcyBKb2ludFBvaW50KHZhbCB4OiBGbG9hdCwgdmFsIHk6IEZsb2F0LCB2YWwgdmlzaWJpbGl0eTogRmxvYXQpCgpkYXRhIGNsYXNzIFBvc2VHZW9tZXRyeSgKICAgIHZhbCBzaG91bGRlcjogSm9pbnRQb2ludCwKICAgIHZhbCBoaXA6IEpvaW50UG9pbnQsCiAgICB2YWwga25lZTogSm9pbnRQb2ludCwKICAgIHZhbCBhbmtsZTogSm9pbnRQb2ludCwKICAgIHZhbCBmb290OiBKb2ludFBvaW50LAogICAgdmFsIGVsYm93OiBKb2ludFBvaW50LAogICAgdmFsIHdyaXN0OiBKb2ludFBvaW50LAogICAgdmFsIG90aGVyU2hvdWxkZXI6IEpvaW50UG9pbnQsCiAgICB2YWwgb3RoZXJIaXA6IEpvaW50UG9pbnQsCiAgICB2YWwgb3RoZXJLbmVlOiBKb2ludFBvaW50LAogICAgdmFsIG90aGVyQW5rbGU6IEpvaW50UG9pbnQsCiAgICB2YWwgYXNwZWN0OiBGbG9hdAopCgpkYXRhIGNsYXNzIFJlcFJlcG9ydCgKICAgIHZhbCB0YWtlb2ZmQW5nbGVzOiBBbmdsZXMsCiAgICB2YWwgdGFrZW9mZldpbmRvd01zOiBMb25nLAogICAgdmFsIGZsaWdodE1zOiBMb25nLAogICAgdmFsIHNjb3JlOiBJbnQsCiAgICB2YWwgZXN0aW1hdGVkR2FpbkNtOiBJbnQsCiAgICB2YWwgYWR2aWNlczogTGlzdDxTdHJpbmc+LAogICAgdmFsIGNyZWF0ZWRBdE1zOiBMb25nCikKCm9iamVjdCBCaW9tZWNoYW5pY3MgewoKICAgIC8qKiBsYW5kbWFyayBpbmRpY2VzIG9mIE1lZGlhUGlwZSBQb3NlICgzMyBwb2ludHMpICovCiAgICBwcml2YXRlIGNvbnN0IHZhbCBMX1NIT1VMREVSID0gMTEKICAgIHByaXZhdGUgY29uc3QgdmFsIFJfU0hPVUxERVIgPSAxMgogICAgcHJpdmF0ZSBjb25zdCB2YWwgTF9FTEJPVyA9IDEzCiAgICBwcml2YXRlIGNvbnN0IHZhbCBSX0VMQk9XID0gMTQKICAgIHByaXZhdGUgY29uc3QgdmFsIExfV1JJU1QgPSAxNQogICAgcHJpdmF0ZSBjb25zdCB2YWwgUl9XUklTVCA9IDE2CiAgICBwcml2YXRlIGNvbnN0IHZhbCBMX0hJUCA9IDIzCiAgICBwcml2YXRlIGNvbnN0IHZhbCBSX0hJUCA9IDI0CiAgICBwcml2YXRlIGNvbnN0IHZhbCBMX0tORUUgPSAyNQogICAgcHJpdmF0ZSBjb25zdCB2YWwgUl9LTkVFID0gMjYKICAgIHByaXZhdGUgY29uc3QgdmFsIExfQU5LTEUgPSAyNwogICAgcHJpdmF0ZSBjb25zdCB2YWwgUl9BTktMRSA9IDI4CiAgICBwcml2YXRlIGNvbnN0IHZhbCBMX0ZPT1QgPSAzMQogICAgcHJpdmF0ZSBjb25zdCB2YWwgUl9GT09UID0gMzIKCiAgICBmdW4gZ2VvbWV0cnkobGFuZG1hcmtzOiBMaXN0PExhbmRtYXJrPiwgYXNwZWN0OiBGbG9hdCk6IFBvc2VHZW9tZXRyeT8gewogICAgICAgIGlmIChsYW5kbWFya3Muc2l6ZSA8IDMzKSByZXR1cm4gbnVsbAogICAgICAgIGZ1biBwdChpOiBJbnQpID0gSm9pbnRQb2ludChsYW5kbWFya3NbaV0ueCwgbGFuZG1hcmtzW2ldLnksIGxhbmRtYXJrc1tpXS52aXNpYmlsaXR5KQogICAgICAgIHZhbCBsZWZ0U2NvcmUgPSBsaXN0T2YoTF9TSE9VTERFUiwgTF9ISVAsIExfS05FRSwgTF9BTktMRSkuc3VtT2YgeyBsYW5kbWFya3NbaXRdLnZpc2liaWxpdHkudG9Eb3VibGUoKSB9CiAgICAgICAgdmFsIHJpZ2h0U2NvcmUgPSBsaXN0T2YoUl9TSE9VTERFUiwgUl9ISVAsIFJfS05FRSwgUl9BTktMRSkuc3VtT2YgeyBsYW5kbWFya3NbaXRdLnZpc2liaWxpdHkudG9Eb3VibGUoKSB9CiAgICAgICAgdmFsIHVzZUxlZnQgPSBsZWZ0U2NvcmUgPj0gcmlnaHRTY29yZQogICAgICAgIHZhbCBzSWR4ID0gaWYgKHVzZUxlZnQpIExfU0hPVUxERVIgZWxzZSBSX1NIT1VMREVSCiAgICAgICAgdmFsIGVJZHggPSBpZiAodXNlTGVmdCkgTF9FTEJPVyBlbHNlIFJfRUxCT1cKICAgICAgICB2YWwgd0lkeCA9IGlmICh1c2VMZWZ0KSBMX1dSSVNUIGVsc2UgUl9XUklTVAogICAgICAgIHZhbCBoSWR4ID0gaWYgKHVzZUxlZnQpIExfSElQIGVsc2UgUl9ISVAKICAgICAgICB2YWwga0lkeCA9IGlmICh1c2VMZWZ0KSBMX0tORUUgZWxzZSBSX0tORUUKICAgICAgICB2YWwgYUlkeCA9IGlmICh1c2VMZWZ0KSBMX0FOS0xFIGVsc2UgUl9BTktMRQogICAgICAgIHZhbCBmSWR4ID0gaWYgKHVzZUxlZnQpIExfRk9PVCBlbHNlIFJfRk9PVAogICAgICAgIHJldHVybiBQb3NlR2VvbWV0cnkoCiAgICAgICAgICAgIHNob3VsZGVyID0gcHQoc0lkeCksIGhpcCA9IHB0KGhJZHgpLCBrbmVlID0gcHQoa0lkeCksIGFua2xlID0gcHQoYUlkeCksCiAgICAgICAgICAgIGZvb3QgPSBwdChmSWR4KSwgZWxib3cgPSBwdChlSWR4KSwgd3Jpc3QgPSBwdCh3SWR4KSwKICAgICAgICAgICAgb3RoZXJTaG91bGRlciA9IHB0KGlmICh1c2VMZWZ0KSBSX1NIT1VMREVSIGVsc2UgTF9TSE9VTERFUiksCiAgICAgICAgICAgIG90aGVySGlwID0gcHQoaWYgKHVzZUxlZnQpIFJfSElQIGVsc2UgTF9ISVApLAogICAgICAgICAgICBvdGhlcktuZWUgPSBwdChpZiAodXNlTGVmdCkgUl9LTkVFIGVsc2UgTF9LTkVFKSwKICAgICAgICAgICAgb3RoZXJBbmtsZSA9IHB0KGlmICh1c2VMZWZ0KSBSX0FOS0xFIGVsc2UgTF9BTktMRSksCiAgICAgICAgICAgIGFzcGVjdCA9IGFzcGVjdAogICAgICAgICkKICAgIH0KCiAgICBmdW4gYW5nbGVzKGc6IFBvc2VHZW9tZXRyeSk6IEFuZ2xlcyB7CiAgICAgICAgLy8gU2NhbGUgeCBieSByZWFsIGFzcGVjdCByYXRpbyBzbyBnZW9tZXRyaWMgYW5nbGVzIGFyZSBub3QgZGlzdG9ydGVkCiAgICAgICAgZnVuIHAoajogSm9pbnRQb2ludCkgPSBKb2ludFBvaW50KGoueCAqIGcuYXNwZWN0LCBqLnksIGoudmlzaWJpbGl0eSkKICAgICAgICB2YWwgcyA9IHAoZy5zaG91bGRlcikKICAgICAgICB2YWwgaCA9IHAoZy5oaXApCiAgICAgICAgdmFsIGsgPSBwKGcua25lZSkKICAgICAgICB2YWwgYSA9IHAoZy5hbmtsZSkKICAgICAgICB2YWwgZiA9IHAoZy5mb290KQogICAgICAgIHZhbCBlID0gcChnLmVsYm93KQoKICAgICAgICB2YWwgaGlwID0gYW5nbGUocywgaCwgaykKICAgICAgICB2YWwga25lZSA9IGFuZ2xlKGgsIGssIGEpCiAgICAgICAgdmFsIGFua2xlID0gYW5nbGUoaywgYSwgZikKICAgICAgICB2YWwgdHJ1bmtMZWFuID0gYW5nbGUoSm9pbnRQb2ludChoLngsIGgueSAtIDFmLCAxZiksIGgsIHMpCiAgICAgICAgdmFsIGFybVN3aW5nID0gYW5nbGUoaCwgcywgZSkKICAgICAgICB2YWwgc2lkZSA9IGlmIChnLmhpcC54IDwgMC41ZikgIuW3puS+pyIgZWxzZSAi5Y+z5L6nIgogICAgICAgIHJldHVybiBBbmdsZXMoaGlwLCBrbmVlLCBhbmtsZSwgdHJ1bmtMZWFuLCBhcm1Td2luZywgc2lkZSkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBhbmdsZShhOiBKb2ludFBvaW50LCBiOiBKb2ludFBvaW50LCBjOiBKb2ludFBvaW50KTogRmxvYXQgewogICAgICAgIHZhbCB2MXggPSBhLnggLSBiLngKICAgICAgICB2YWwgdjF5ID0gYS55IC0gYi55CiAgICAgICAgdmFsIHYyeCA9IGMueCAtIGIueAogICAgICAgIHZhbCB2MnkgPSBjLnkgLSBiLnkKICAgICAgICB2YWwgZGVub20gPSBoeXBvdCh2MXgsIHYxeSkgKiBoeXBvdCh2MngsIHYyeSkKICAgICAgICBpZiAoZGVub20gPCAxZS02ZikgcmV0dXJuIDBmCiAgICAgICAgdmFsIGNvcyA9ICgodjF4ICogdjJ4ICsgdjF5ICogdjJ5KSAvIGRlbm9tKS5jb2VyY2VJbigtMWYsIDFmKQogICAgICAgIHJldHVybiBNYXRoLnRvRGVncmVlcyhhY29zKGNvcykudG9Eb3VibGUoKSkudG9GbG9hdCgpCiAgICB9CgogICAgZnVuIGV2YWx1YXRlKGE6IEFuZ2xlcywgd2luZG93TXM6IExvbmcsIGZsaWdodE1zOiBMb25nKTogUmVwUmVwb3J0IHsKICAgICAgICB2YWwgcyA9IEFuZ2xlcy5TVEFOREFSRAogICAgICAgIHZhbCBkSGlwID0gbWF4T2YoMGYsIHMuaGlwIC0gYS5oaXApCiAgICAgICAgdmFsIGRLbmVlID0gbWF4T2YoMGYsIHMua25lZSAtIGEua25lZSkKICAgICAgICB2YWwgZEFua2xlID0gbWF4T2YoMGYsIHMuYW5rbGUgLSBhLmFua2xlKQogICAgICAgIHZhbCBkVHJ1bmsgPSBhYnMoYS50cnVua0xlYW4gLSBzLnRydW5rTGVhbikKICAgICAgICB2YWwgZEFybSA9IG1heE9mKDBmLCBzLmFybVN3aW5nIC0gYS5hcm1Td2luZykKICAgICAgICB2YWwgcGVuYWx0eSA9IGRIaXAgKiAwLjMwZiArIGRLbmVlICogMC4zMGYgKyBkQW5rbGUgKiAwLjE1ZiArIGRUcnVuayAqIDAuMTVmICsgZEFybSAqIDAuMTBmCiAgICAgICAgdmFsIHNjb3JlID0gKDEwMGYgLSBwZW5hbHR5ICogMS42ZikuY29lcmNlSW4oMjVmLCAxMDBmKS5yb3VuZFRvSW50KCkKICAgICAgICB2YWwgZ2FpbiA9IChwZW5hbHR5ICogMC40NWYpLmNvZXJjZUluKDBmLCAyOGYpLnJvdW5kVG9JbnQoKQoKICAgICAgICB2YWwgYWR2aWNlcyA9IEFycmF5TGlzdDxTdHJpbmc+KCkKICAgICAgICBpZiAoZEhpcCA+IDhmKSBhZHZpY2VzLmFkZCgi5bGV6auL5beuICR7ZEhpcC5yb3VuZFRvSW50KCl9wrDvvJrotbfot7Pnnqzpl7Tpq4vmsqHmiZPlvIDvvIzliqDlvLroh4Dogozlj5HlipvkuI7lhYXliIbkvLjpq4vnu4PkuaAiKQogICAgICAgIGlmIChkS25lZSA+IDhmKSBhZHZpY2VzLmFkZCgi6Iad6Lms5Ly45beuICR7ZEtuZWUucm91bmRUb0ludCgpfcKw77ya6Iad55uW5pyq5YWF5YiG5omT55u077yM6Lms5Zyw5Yqb6YeP5pyJ5o2f5aSx77yM57uD5b+r6YCf5Ly46IadIikKICAgICAgICBpZiAoZEFua2xlID4gMTJmKSBhZHZpY2VzLmFkZCgi6Lid6Lms5Ly45beuICR7ZEFua2xlLnJvdW5kVG9JbnQoKX3CsO+8muemu+WcsOWJjeiEmui4neayoee7t+ebtO+8jOWBmuaPkOi4tS/om5not7PlvLrljJbouJ3lipvph48iKQogICAgICAgIGlmIChkVHJ1bmsgPiAxMmYpIGFkdmljZXMuYWRkKCLouq/lubLliY3lgL4gJHthLnRydW5rTGVhbi5yb3VuZFRvSW50KCl9wrDvvIjlj4LogIMgJHtzLnRydW5rTGVhbi5yb3VuZFRvSW50KCl9wrDvvInvvJrosIPmlbTph43lv4PkuI7mkYboh4LphY3lkIgiKQogICAgICAgIGlmIChkQXJtID4gMjBmKSBhZHZpY2VzLmFkZCgi5pGG6IeC5LiN6LazICR7ZEFybS5yb3VuZFRvSW50KCl9wrDvvJrlj4zoh4Llv6vpgJ/kuIrmkYbliLDogLPkvqflj6/mmI7mmL7luKbpq5jph43lv4MiKQogICAgICAgIGlmICh3aW5kb3dNcyBpbiAxTC4uOTk5TCAmJiB3aW5kb3dNcyA+IDM4MEwpIGFkdmljZXMuYWRkKCLotbfot7PouazkvLjnlKjml7YgJHt3aW5kb3dNc31tcyDlgY/plb/vvJrliqDlv6vniIblj5HouazkvLjoioLlpY/vvIjnm67moIfnuqYgMjgwbXPvvIkiKQogICAgICAgIGlmIChmbGlnaHRNcyBpbiAxTC4uOTk5TCAmJiBmbGlnaHRNcyA8IDIyMEwpIGFkdmljZXMuYWRkKCLohb7nqbogJHtmbGlnaHRNc31tcyDlgY/nn63vvJrmj5Dpq5jotbfot7PlnoLnm7TpgJ/luqbvvIzokL3lnLDliY3lho3mlLbohb8iKQogICAgICAgIGlmIChhZHZpY2VzLmlzRW1wdHkoKSkgYWR2aWNlcy5hZGQoIuS4ieWFs+iKguS8uOWxleWFheWIhuOAgei5rOS8uOiKguWlj+e0p+WHke+8jOS/neaMgei/meS4quWKqOS9nOWumuWei++8gSIpCgogICAgICAgIHJldHVybiBSZXBSZXBvcnQoCiAgICAgICAgICAgIHRha2VvZmZBbmdsZXMgPSBhLAogICAgICAgICAgICB0YWtlb2ZmV2luZG93TXMgPSB3aW5kb3dNcywKICAgICAgICAgICAgZmxpZ2h0TXMgPSBmbGlnaHRNcywKICAgICAgICAgICAgc2NvcmUgPSBzY29yZSwKICAgICAgICAgICAgZXN0aW1hdGVkR2FpbkNtID0gZ2FpbiwKICAgICAgICAgICAgYWR2aWNlcyA9IGFkdmljZXMsCiAgICAgICAgICAgIGNyZWF0ZWRBdE1zID0gU3lzdGVtLmN1cnJlbnRUaW1lTWlsbGlzKCkKICAgICAgICApCiAgICB9Cn0KCi8qKiBSZWFsLXRpbWUgcGhhc2UgZGV0ZWN0b3IgZm9yIHRoZSBzdGFuZGluZyBsb25nIGp1bXAsIHdpdGggRU1BIHNtb290aGluZy4gKi8KY2xhc3MgSnVtcEFuYWx5emVyIHsKCiAgICBAVm9sYXRpbGUgdmFyIHBoYXNlOiBQaGFzZSA9IFBoYXNlLlJFQURZCiAgICAgICAgcHJpdmF0ZSBzZXQKICAgIEBWb2xhdGlsZSB2YXIgc21vb3RoZWQ6IEFuZ2xlcz8gPSBudWxsCiAgICAgICAgcHJpdmF0ZSBzZXQKICAgIEBWb2xhdGlsZSB2YXIgbGFzdFJlcG9ydDogUmVwUmVwb3J0PyA9IG51bGwKICAgICAgICBwcml2YXRlIHNldAogICAgQFZvbGF0aWxlIHZhciB0YWtlb2ZmV2luZG93TXM6IExvbmcgPSAwCiAgICAgICAgcHJpdmF0ZSBzZXQKICAgIEBWb2xhdGlsZSB2YXIgZmxpZ2h0TXM6IExvbmcgPSAwCiAgICAgICAgcHJpdmF0ZSBzZXQKCiAgICBwcml2YXRlIHZhciBpbml0aWFsaXplZCA9IGZhbHNlCiAgICBwcml2YXRlIHZhciBiYXNlbGluZUhpcFkgPSAwLjVmCiAgICBwcml2YXRlIHZhciBiYXNlbGluZUZvb3RZID0gMC45ZgogICAgcHJpdmF0ZSB2YXIgcHJldkhpcFkgPSAwLjVmCiAgICBwcml2YXRlIHZhciBjcm91Y2hTdGFydE1zID0gMEwKICAgIHByaXZhdGUgdmFyIGNyb3VjaE1pbktuZWUgPSAxODBmCiAgICBwcml2YXRlIHZhciB0YWtlb2ZmU3RhcnRNcyA9IDBMCiAgICBwcml2YXRlIHZhciB0YWtlb2ZmUGVha0tuZWUgPSAwZgogICAgcHJpdmF0ZSB2YXIgdGFrZW9mZlBlYWtBbmdsZXM6IEFuZ2xlcz8gPSBudWxsCiAgICBwcml2YXRlIHZhciB0YWtlb2ZmUGVha0hpcFkgPSAxZgogICAgcHJpdmF0ZSB2YXIgdGFrZW9mZlBlYWtUcyA9IDBMCiAgICBwcml2YXRlIHZhciBmbGlnaHRTdGFydE1zID0gMEwKICAgIHByaXZhdGUgdmFyIGZsaWdodEFwZXhIaXBZID0gMWYKCiAgICBAU3luY2hyb25pemVkIGZ1biByZXNldCgpIHsKICAgICAgICBwaGFzZSA9IFBoYXNlLlJFQURZCiAgICAgICAgc21vb3RoZWQgPSBudWxsCiAgICAgICAgdGFrZW9mZldpbmRvd01zID0gMAogICAgICAgIGZsaWdodE1zID0gMAogICAgICAgIGluaXRpYWxpemVkID0gZmFsc2UKICAgICAgICBjcm91Y2hNaW5LbmVlID0gMTgwZgogICAgICAgIHRha2VvZmZQZWFrS25lZSA9IDBmCiAgICAgICAgdGFrZW9mZlBlYWtBbmdsZXMgPSBudWxsCiAgICB9CgogICAgLyoqIE1hbnVhbCBmcmVlemUgb2YgdGhlIGN1cnJlbnQgaW5zdGFudCBhcyB0aGUgdGFrZW9mZiBrZXkgZnJhbWUuICovCiAgICBAU3luY2hyb25pemVkIGZ1biBmcmVlemVDdXJyZW50QXNUYWtlb2ZmKCk6IFJlcFJlcG9ydD8gewogICAgICAgIHZhbCBhID0gc21vb3RoZWQgPzogcmV0dXJuIG51bGwKICAgICAgICB0YWtlb2ZmV2luZG93TXMgPSAyODAKICAgICAgICBmbGlnaHRNcyA9IDAKICAgICAgICBwaGFzZSA9IFBoYXNlLkxBTkRJTkcKICAgICAgICB2YWwgcmVwb3J0ID0gQmlvbWVjaGFuaWNzLmV2YWx1YXRlKGEsIHRha2VvZmZXaW5kb3dNcywgMCkKICAgICAgICBsYXN0UmVwb3J0ID0gcmVwb3J0CiAgICAgICAgcmV0dXJuIHJlcG9ydAogICAgfQoKICAgIEBTeW5jaHJvbml6ZWQgZnVuIHVwZGF0ZShhbmdsZXM6IEFuZ2xlcywgaGlwWTogRmxvYXQsIGZvb3RZOiBGbG9hdCwgbm93TXM6IExvbmcpOiBBbmdsZXMgewogICAgICAgIGlmICghaW5pdGlhbGl6ZWQpIHsKICAgICAgICAgICAgc21vb3RoZWQgPSBhbmdsZXMKICAgICAgICAgICAgYmFzZWxpbmVIaXBZID0gaGlwWQogICAgICAgICAgICBiYXNlbGluZUZvb3RZID0gZm9vdFkKICAgICAgICAgICAgcHJldkhpcFkgPSBoaXBZCiAgICAgICAgICAgIGluaXRpYWxpemVkID0gdHJ1ZQogICAgICAgICAgICByZXR1cm4gYW5nbGVzCiAgICAgICAgfQogICAgICAgIHZhbCBwcmV2ID0gc21vb3RoZWQhIQogICAgICAgIHZhbCBhbHBoYSA9IDAuNGYKICAgICAgICB2YWwgYSA9IEFuZ2xlcygKICAgICAgICAgICAgaGlwID0gcHJldi5oaXAgKyAoYW5nbGVzLmhpcCAtIHByZXYuaGlwKSAqIGFscGhhLAogICAgICAgICAgICBrbmVlID0gcHJldi5rbmVlICsgKGFuZ2xlcy5rbmVlIC0gcHJldi5rbmVlKSAqIGFscGhhLAogICAgICAgICAgICBhbmtsZSA9IHByZXYuYW5rbGUgKyAoYW5nbGVzLmFua2xlIC0gcHJldi5hbmtsZSkgKiBhbHBoYSwKICAgICAgICAgICAgdHJ1bmtMZWFuID0gcHJldi50cnVua0xlYW4gKyAoYW5nbGVzLnRydW5rTGVhbiAtIHByZXYudHJ1bmtMZWFuKSAqIGFscGhhLAogICAgICAgICAgICBhcm1Td2luZyA9IHByZXYuYXJtU3dpbmcgKyAoYW5nbGVzLmFybVN3aW5nIC0gcHJldi5hcm1Td2luZykgKiBhbHBoYSwKICAgICAgICAgICAgc2lkZSA9IGFuZ2xlcy5zaWRlCiAgICAgICAgKQogICAgICAgIHNtb290aGVkID0gYQoKICAgICAgICAvLyBTbG93bHkgYWRhcHQgc3RhbmRpbmcgYmFzZWxpbmUgd2hpbGUgdXByaWdodCBhbmQgaWRsZQogICAgICAgIGlmIChwaGFzZSA9PSBQaGFzZS5SRUFEWSAmJiBhLmtuZWUgPiAxNTVmKSB7CiAgICAgICAgICAgIGJhc2VsaW5lSGlwWSA9IGJhc2VsaW5lSGlwWSAqIDAuOTZmICsgaGlwWSAqIDAuMDRmCiAgICAgICAgICAgIGJhc2VsaW5lRm9vdFkgPSBiYXNlbGluZUZvb3RZICogMC45NmYgKyBmb290WSAqIDAuMDRmCiAgICAgICAgfQoKICAgICAgICB3aGVuIChwaGFzZSkgewogICAgICAgICAgICBQaGFzZS5SRUFEWSAtPiB7CiAgICAgICAgICAgICAgICBpZiAoYS5rbmVlIDwgMTQ4ZiAmJiBoaXBZID4gYmFzZWxpbmVIaXBZICsgMC4wMTJmKSB7CiAgICAgICAgICAgICAgICAgICAgcGhhc2UgPSBQaGFzZS5DUk9VQ0gKICAgICAgICAgICAgICAgICAgICBjcm91Y2hTdGFydE1zID0gbm93TXMKICAgICAgICAgICAgICAgICAgICBjcm91Y2hNaW5LbmVlID0gYS5rbmVlCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgUGhhc2UuQ1JPVUNIIC0+IHsKICAgICAgICAgICAgICAgIGNyb3VjaE1pbktuZWUgPSBtaW5PZihjcm91Y2hNaW5LbmVlLCBhLmtuZWUpCiAgICAgICAgICAgICAgICB2YWwgZXh0ZW5kaW5nID0gYS5rbmVlID4gY3JvdWNoTWluS25lZSArIDE2ZiAmJiBhLmtuZWUgPj0gMTQ4ZgogICAgICAgICAgICAgICAgdmFsIHJpc2luZyA9IGhpcFkgPCBwcmV2SGlwWSArIDAuMDA0ZgogICAgICAgICAgICAgICAgaWYgKGV4dGVuZGluZyAmJiByaXNpbmcpIHsKICAgICAgICAgICAgICAgICAgICBwaGFzZSA9IFBoYXNlLlRBS0VPRkYKICAgICAgICAgICAgICAgICAgICB0YWtlb2ZmU3RhcnRNcyA9IG5vd01zCiAgICAgICAgICAgICAgICAgICAgdGFrZW9mZlBlYWtLbmVlID0gYS5rbmVlCiAgICAgICAgICAgICAgICAgICAgdGFrZW9mZlBlYWtBbmdsZXMgPSBhCiAgICAgICAgICAgICAgICAgICAgdGFrZW9mZlBlYWtIaXBZID0gaGlwWQogICAgICAgICAgICAgICAgICAgIHRha2VvZmZQZWFrVHMgPSBub3dNcwogICAgICAgICAgICAgICAgfSBlbHNlIGlmIChub3dNcyAtIGNyb3VjaFN0YXJ0TXMgPiA1MDAwTCkgewogICAgICAgICAgICAgICAgICAgIHBoYXNlID0gUGhhc2UuUkVBRFkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICBQaGFzZS5UQUtFT0ZGIC0+IHsKICAgICAgICAgICAgICAgIGlmIChhLmtuZWUgPj0gdGFrZW9mZlBlYWtLbmVlIC0gMS41ZiAmJiBhLmtuZWUgPj0gMTQ4ZikgewogICAgICAgICAgICAgICAgICAgIHRha2VvZmZQZWFrS25lZSA9IGEua25lZQogICAgICAgICAgICAgICAgICAgIHRha2VvZmZQZWFrQW5nbGVzID0gYQogICAgICAgICAgICAgICAgICAgIHRha2VvZmZQZWFrSGlwWSA9IGhpcFkKICAgICAgICAgICAgICAgICAgICB0YWtlb2ZmUGVha1RzID0gbm93TXMKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIHZhbCByaXNpbmdGYXN0ID0gaGlwWSA8IHRha2VvZmZQZWFrSGlwWSAtIDAuMDIyZiAmJiBhLmtuZWUgPCB0YWtlb2ZmUGVha0tuZWUgLSAxMGYKICAgICAgICAgICAgICAgIGlmIChyaXNpbmdGYXN0IHx8IG5vd01zIC0gdGFrZW9mZlN0YXJ0TXMgPiA5MDBMKSB7CiAgICAgICAgICAgICAgICAgICAgdGFrZW9mZldpbmRvd01zID0gKHRha2VvZmZQZWFrVHMgLSB0YWtlb2ZmU3RhcnRNcykuY29lcmNlSW4oODBMLCA5MDBMKQogICAgICAgICAgICAgICAgICAgIHBoYXNlID0gUGhhc2UuRkxJR0hUCiAgICAgICAgICAgICAgICAgICAgZmxpZ2h0U3RhcnRNcyA9IHRha2VvZmZQZWFrVHMKICAgICAgICAgICAgICAgICAgICBmbGlnaHRBcGV4SGlwWSA9IGhpcFkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICBQaGFzZS5GTElHSFQgLT4gewogICAgICAgICAgICAgICAgZmxpZ2h0QXBleEhpcFkgPSBtaW5PZihmbGlnaHRBcGV4SGlwWSwgaGlwWSkKICAgICAgICAgICAgICAgIHZhbCBsYW5kZWQgPSBoaXBZID4gZmxpZ2h0QXBleEhpcFkgKyAwLjA0ZiAmJgogICAgICAgICAgICAgICAgICAgIGZvb3RZID4gYmFzZWxpbmVGb290WSAtIDAuMDRmICYmIGEua25lZSA8IDE1NWYKICAgICAgICAgICAgICAgIGlmIChsYW5kZWQgfHwgbm93TXMgLSBmbGlnaHRTdGFydE1zID4gMTYwMEwpIHsKICAgICAgICAgICAgICAgICAgICBwaGFzZSA9IFBoYXNlLkxBTkRJTkcKICAgICAgICAgICAgICAgICAgICBmbGlnaHRNcyA9IChub3dNcyAtIGZsaWdodFN0YXJ0TXMpLmNvZXJjZUluKDBMLCAyMDAwTCkKICAgICAgICAgICAgICAgICAgICB2YWwgcGVhayA9IHRha2VvZmZQZWFrQW5nbGVzID86IGEKICAgICAgICAgICAgICAgICAgICBsYXN0UmVwb3J0ID0gQmlvbWVjaGFuaWNzLmV2YWx1YXRlKHBlYWssIHRha2VvZmZXaW5kb3dNcywgZmxpZ2h0TXMpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgUGhhc2UuTEFORElORyAtPiB7CiAgICAgICAgICAgICAgICBpZiAobm93TXMgLSBmbGlnaHRTdGFydE1zID4gMjYwMEwgfHwgKGEua25lZSA+IDE2MGYgJiYgbm93TXMgLSBmbGlnaHRTdGFydE1zID4gMTIwMEwpKSB7CiAgICAgICAgICAgICAgICAgICAgcGhhc2UgPSBQaGFzZS5SRUFEWQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHByZXZIaXBZID0gaGlwWQogICAgICAgIHJldHVybiBhCiAgICB9Cn0KCi8qKiBTaW1wbGUgY2FkZW5jZSBjb3VudGVyIGZvciBydW5uaW5nIC8gcm9wZSBza2lwcGluZyBtb2Rlcy4gKi8KY2xhc3MgQ2FkZW5jZVRyYWNrZXIgewogICAgcHJpdmF0ZSB2YWwgZXZlbnRzID0gQXJyYXlEZXF1ZTxMb25nPigpCiAgICB2YXIgY2FkZW5jZSA9IDAKICAgICAgICBwcml2YXRlIHNldAogICAgdmFyIGNvdW50ID0gMAogICAgICAgIHByaXZhdGUgc2V0CgogICAgZnVuIHVwZGF0ZShrbmVlQW5nbGU6IEZsb2F0LCBub3dNczogTG9uZykgewogICAgICAgIGlmIChrbmVlQW5nbGUgPCAxMThmKSB7CiAgICAgICAgICAgIGlmIChldmVudHMuaXNFbXB0eSgpIHx8IG5vd01zIC0gZXZlbnRzLmxhc3QoKSA+IDE4MEwpIHsKICAgICAgICAgICAgICAgIGV2ZW50cy5hZGRMYXN0KG5vd01zKQogICAgICAgICAgICAgICAgY291bnQrKwogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHdoaWxlIChldmVudHMuaXNOb3RFbXB0eSgpICYmIG5vd01zIC0gZXZlbnRzLmZpcnN0KCkgPiAxMF8wMDBMKSBldmVudHMucmVtb3ZlRmlyc3QoKQogICAgICAgIGlmIChldmVudHMuc2l6ZSA+PSAyKSB7CiAgICAgICAgICAgIHZhbCBzcGFuID0gKGV2ZW50cy5sYXN0KCkgLSBldmVudHMuZmlyc3QoKSkuY29lcmNlQXRMZWFzdCgxTCkKICAgICAgICAgICAgY2FkZW5jZSA9ICgoKGV2ZW50cy5zaXplIC0gMSkgKiA2MF8wMDBmKSAvIHNwYW4pLnJvdW5kVG9JbnQoKQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gcmVzZXQoKSB7CiAgICAgICAgZXZlbnRzLmNsZWFyKCkKICAgICAgICBjYWRlbmNlID0gMAogICAgICAgIGNvdW50ID0gMAogICAgfQp9CgovKiogVmlzdWFsIGhlbHBlcjogbGVuZ3RoIG9mIGEgc2VnbWVudCBpbiBhc3BlY3QtY29ycmVjdGVkIG5vcm1hbGl6ZWQgY29vcmRpbmF0ZXMuICovCmZ1biBzZWdtZW50TGVuZ3RoKGE6IEpvaW50UG9pbnQsIGI6IEpvaW50UG9pbnQsIGFzcGVjdDogRmxvYXQpOiBGbG9hdCB7CiAgICB2YWwgZHggPSAoYS54IC0gYi54KSAqIGFzcGVjdAogICAgdmFsIGR5ID0gYS55IC0gYi55CiAgICByZXR1cm4gc3FydChkeCAqIGR4ICsgZHkgKiBkeSkKfQo=
+package com.jumpai.mocap
+
+import kotlin.math.abs
+import kotlin.math.acos
+import kotlin.math.hypot
+import kotlin.math.roundToInt
+import kotlin.math.sqrt
+
+enum class SportMode(val label: String) {
+    LONG_JUMP("立定跳远"),
+    RUNNING("跑步"),
+    ROPE_SKIP("跳绳")
+}
+
+enum class Phase(val label: String, val color: Int) {
+    READY("待机 · 请站定", 0xFF37E6E0.toInt()),
+    CROUCH("下蹲预摆", 0xFFFFC94A.toInt()),
+    TAKEOFF("起跳 · 抓 0.28s", 0xFFB6FF3B.toInt()),
+    FLIGHT("腾空", 0xFF7CC4FF.toInt()),
+    LANDING("落地 · 报告已生成", 0xFFFF7A7A.toInt())
+}
+
+data class Angles(
+    val hip: Float,        // 展髋角：躯干-大腿，越接近 180° 表示髋部打开越充分
+    val knee: Float,       // 膝蹬伸角：大腿-小腿，180° 为完全伸直
+    val ankle: Float,      // 踝蹬伸角：小腿-脚掌
+    val trunkLean: Float,  // 躯干前倾角（相对竖直线）
+    val armSwing: Float,   // 摆臂角：躯干-上臂
+    val side: String       // 当前采用身体侧
+) {
+    companion object {
+        // 体育教学参考值（非绝对标准，仅作动作对标）
+        val STANDARD = Angles(170f, 175f, 165f, 18f, 155f, "标准")
+    }
+}
+
+data class JointPoint(val x: Float, val y: Float, val visibility: Float)
+
+data class PoseGeometry(
+    val shoulder: JointPoint,
+    val hip: JointPoint,
+    val knee: JointPoint,
+    val ankle: JointPoint,
+    val foot: JointPoint,
+    val elbow: JointPoint,
+    val wrist: JointPoint,
+    val otherShoulder: JointPoint,
+    val otherHip: JointPoint,
+    val otherKnee: JointPoint,
+    val otherAnkle: JointPoint,
+    val aspect: Float
+)
+
+data class RepReport(
+    val takeoffAngles: Angles,
+    val takeoffWindowMs: Long,
+    val flightMs: Long,
+    val score: Int,
+    val estimatedGainCm: Int,
+    val advices: List<String>,
+    val createdAtMs: Long
+)
+
+object Biomechanics {
+
+    /** landmark indices of MediaPipe Pose (33 points) */
+    private const val L_SHOULDER = 11
+    private const val R_SHOULDER = 12
+    private const val L_ELBOW = 13
+    private const val R_ELBOW = 14
+    private const val L_WRIST = 15
+    private const val R_WRIST = 16
+    private const val L_HIP = 23
+    private const val R_HIP = 24
+    private const val L_KNEE = 25
+    private const val R_KNEE = 26
+    private const val L_ANKLE = 27
+    private const val R_ANKLE = 28
+    private const val L_FOOT = 31
+    private const val R_FOOT = 32
+
+    fun geometry(landmarks: List<Landmark>, aspect: Float): PoseGeometry? {
+        if (landmarks.size < 33) return null
+        fun pt(i: Int) = JointPoint(landmarks[i].x, landmarks[i].y, landmarks[i].visibility)
+        val leftScore = listOf(L_SHOULDER, L_HIP, L_KNEE, L_ANKLE).sumOf { landmarks[it].visibility.toDouble() }
+        val rightScore = listOf(R_SHOULDER, R_HIP, R_KNEE, R_ANKLE).sumOf { landmarks[it].visibility.toDouble() }
+        val useLeft = leftScore >= rightScore
+        val sIdx = if (useLeft) L_SHOULDER else R_SHOULDER
+        val eIdx = if (useLeft) L_ELBOW else R_ELBOW
+        val wIdx = if (useLeft) L_WRIST else R_WRIST
+        val hIdx = if (useLeft) L_HIP else R_HIP
+        val kIdx = if (useLeft) L_KNEE else R_KNEE
+        val aIdx = if (useLeft) L_ANKLE else R_ANKLE
+        val fIdx = if (useLeft) L_FOOT else R_FOOT
+        return PoseGeometry(
+            shoulder = pt(sIdx), hip = pt(hIdx), knee = pt(kIdx), ankle = pt(aIdx),
+            foot = pt(fIdx), elbow = pt(eIdx), wrist = pt(wIdx),
+            otherShoulder = pt(if (useLeft) R_SHOULDER else L_SHOULDER),
+            otherHip = pt(if (useLeft) R_HIP else L_HIP),
+            otherKnee = pt(if (useLeft) R_KNEE else L_KNEE),
+            otherAnkle = pt(if (useLeft) R_ANKLE else L_ANKLE),
+            aspect = aspect
+        )
+    }
+
+    fun angles(g: PoseGeometry): Angles {
+        // Scale x by real aspect ratio so geometric angles are not distorted
+        fun p(j: JointPoint) = JointPoint(j.x * g.aspect, j.y, j.visibility)
+        val s = p(g.shoulder)
+        val h = p(g.hip)
+        val k = p(g.knee)
+        val a = p(g.ankle)
+        val f = p(g.foot)
+        val e = p(g.elbow)
+
+        val hip = angle(s, h, k)
+        val knee = angle(h, k, a)
+        val ankle = angle(k, a, f)
+        val trunkLean = angle(JointPoint(h.x, h.y - 1f, 1f), h, s)
+        val armSwing = angle(h, s, e)
+        val side = if (g.hip.x < 0.5f) "左侧" else "右侧"
+        return Angles(hip, knee, ankle, trunkLean, armSwing, side)
+    }
+
+    private fun angle(a: JointPoint, b: JointPoint, c: JointPoint): Float {
+        val v1x = a.x - b.x
+        val v1y = a.y - b.y
+        val v2x = c.x - b.x
+        val v2y = c.y - b.y
+        val denom = hypot(v1x, v1y) * hypot(v2x, v2y)
+        if (denom < 1e-6f) return 0f
+        val cos = ((v1x * v2x + v1y * v2y) / denom).coerceIn(-1f, 1f)
+        return Math.toDegrees(acos(cos).toDouble()).toFloat()
+    }
+
+    fun evaluate(a: Angles, windowMs: Long, flightMs: Long): RepReport {
+        val s = Angles.STANDARD
+        val dHip = maxOf(0f, s.hip - a.hip)
+        val dKnee = maxOf(0f, s.knee - a.knee)
+        val dAnkle = maxOf(0f, s.ankle - a.ankle)
+        val dTrunk = abs(a.trunkLean - s.trunkLean)
+        val dArm = maxOf(0f, s.armSwing - a.armSwing)
+        val penalty = dHip * 0.30f + dKnee * 0.30f + dAnkle * 0.15f + dTrunk * 0.15f + dArm * 0.10f
+        val score = (100f - penalty * 1.6f).coerceIn(25f, 100f).roundToInt()
+        val gain = (penalty * 0.45f).coerceIn(0f, 28f).roundToInt()
+
+        val advices = ArrayList<String>()
+        if (dHip > 8f) advices.add("展髋差 ${dHip.roundToInt()}°：起跳瞬间髋没打开，加强臀肌发力与充分伸髋练习")
+        if (dKnee > 8f) advices.add("膝蹬伸差 ${dKnee.roundToInt()}°：膝盖未充分打直，蹬地力量有损失，练快速伸膝")
+        if (dAnkle > 12f) advices.add("踝蹬伸差 ${dAnkle.roundToInt()}°：离地前脚踝没绷直，做提踵/蛙跳强化踝力量")
+        if (dTrunk > 12f) advices.add("躯干前倾 ${a.trunkLean.roundToInt()}°（参考 ${s.trunkLean.roundToInt()}°）：调整重心与摆臂配合")
+        if (dArm > 20f) advices.add("摆臂不足 ${dArm.roundToInt()}°：双臂快速上摆到耳侧可明显带高重心")
+        if (windowMs in 1L..999L && windowMs > 380L) advices.add("起跳蹬伸用时 ${windowMs}ms 偏长：加快爆发蹬伸节奏（目标约 280ms）")
+        if (flightMs in 1L..999L && flightMs < 220L) advices.add("腾空 ${flightMs}ms 偏短：提高起跳垂直速度，落地前再收腿")
+        if (advices.isEmpty()) advices.add("三关节伸展充分、蹬伸节奏紧凑，保持这个动作定型！")
+
+        return RepReport(
+            takeoffAngles = a,
+            takeoffWindowMs = windowMs,
+            flightMs = flightMs,
+            score = score,
+            estimatedGainCm = gain,
+            advices = advices,
+            createdAtMs = System.currentTimeMillis()
+        )
+    }
+}
+
+/** Real-time phase detector for the standing long jump, with EMA smoothing. */
+class JumpAnalyzer {
+
+    @Volatile var phase: Phase = Phase.READY
+        private set
+    @Volatile var smoothed: Angles? = null
+        private set
+    @Volatile var lastReport: RepReport? = null
+        private set
+    @Volatile var takeoffWindowMs: Long = 0
+        private set
+    @Volatile var flightMs: Long = 0
+        private set
+
+    private var initialized = false
+    private var baselineHipY = 0.5f
+    private var baselineFootY = 0.9f
+    private var prevHipY = 0.5f
+    private var crouchStartMs = 0L
+    private var crouchMinKnee = 180f
+    private var takeoffStartMs = 0L
+    private var takeoffPeakKnee = 0f
+    private var takeoffPeakAngles: Angles? = null
+    private var takeoffPeakHipY = 1f
+    private var takeoffPeakTs = 0L
+    private var flightStartMs = 0L
+    private var flightApexHipY = 1f
+
+    @Synchronized fun reset() {
+        phase = Phase.READY
+        smoothed = null
+        takeoffWindowMs = 0
+        flightMs = 0
+        initialized = false
+        crouchMinKnee = 180f
+        takeoffPeakKnee = 0f
+        takeoffPeakAngles = null
+    }
+
+    /** Manual freeze of the current instant as the takeoff key frame. */
+    @Synchronized fun freezeCurrentAsTakeoff(): RepReport? {
+        val a = smoothed ?: return null
+        takeoffWindowMs = 280
+        flightMs = 0
+        phase = Phase.LANDING
+        val report = Biomechanics.evaluate(a, takeoffWindowMs, 0)
+        lastReport = report
+        return report
+    }
+
+    @Synchronized fun update(angles: Angles, hipY: Float, footY: Float, nowMs: Long): Angles {
+        if (!initialized) {
+            smoothed = angles
+            baselineHipY = hipY
+            baselineFootY = footY
+            prevHipY = hipY
+            initialized = true
+            return angles
+        }
+        val prev = smoothed!!
+        val alpha = 0.4f
+        val a = Angles(
+            hip = prev.hip + (angles.hip - prev.hip) * alpha,
+            knee = prev.knee + (angles.knee - prev.knee) * alpha,
+            ankle = prev.ankle + (angles.ankle - prev.ankle) * alpha,
+            trunkLean = prev.trunkLean + (angles.trunkLean - prev.trunkLean) * alpha,
+            armSwing = prev.armSwing + (angles.armSwing - prev.armSwing) * alpha,
+            side = angles.side
+        )
+        smoothed = a
+
+        // Slowly adapt standing baseline while upright and idle
+        if (phase == Phase.READY && a.knee > 155f) {
+            baselineHipY = baselineHipY * 0.96f + hipY * 0.04f
+            baselineFootY = baselineFootY * 0.96f + footY * 0.04f
+        }
+
+        when (phase) {
+            Phase.READY -> {
+                if (a.knee < 148f && hipY > baselineHipY + 0.012f) {
+                    phase = Phase.CROUCH
+                    crouchStartMs = nowMs
+                    crouchMinKnee = a.knee
+                }
+            }
+            Phase.CROUCH -> {
+                crouchMinKnee = minOf(crouchMinKnee, a.knee)
+                val extending = a.knee > crouchMinKnee + 16f && a.knee >= 148f
+                val rising = hipY < prevHipY + 0.004f
+                if (extending && rising) {
+                    phase = Phase.TAKEOFF
+                    takeoffStartMs = nowMs
+                    takeoffPeakKnee = a.knee
+                    takeoffPeakAngles = a
+                    takeoffPeakHipY = hipY
+                    takeoffPeakTs = nowMs
+                } else if (nowMs - crouchStartMs > 5000L) {
+                    phase = Phase.READY
+                }
+            }
+            Phase.TAKEOFF -> {
+                if (a.knee >= takeoffPeakKnee - 1.5f && a.knee >= 148f) {
+                    takeoffPeakKnee = a.knee
+                    takeoffPeakAngles = a
+                    takeoffPeakHipY = hipY
+                    takeoffPeakTs = nowMs
+                }
+                val risingFast = hipY < takeoffPeakHipY - 0.022f && a.knee < takeoffPeakKnee - 10f
+                if (risingFast || nowMs - takeoffStartMs > 900L) {
+                    takeoffWindowMs = (takeoffPeakTs - takeoffStartMs).coerceIn(80L, 900L)
+                    phase = Phase.FLIGHT
+                    flightStartMs = takeoffPeakTs
+                    flightApexHipY = hipY
+                }
+            }
+            Phase.FLIGHT -> {
+                flightApexHipY = minOf(flightApexHipY, hipY)
+                val landed = hipY > flightApexHipY + 0.04f &&
+                    footY > baselineFootY - 0.04f && a.knee < 155f
+                if (landed || nowMs - flightStartMs > 1600L) {
+                    phase = Phase.LANDING
+                    flightMs = (nowMs - flightStartMs).coerceIn(0L, 2000L)
+                    val peak = takeoffPeakAngles ?: a
+                    lastReport = Biomechanics.evaluate(peak, takeoffWindowMs, flightMs)
+                }
+            }
+            Phase.LANDING -> {
+                if (nowMs - flightStartMs > 2600L || (a.knee > 160f && nowMs - flightStartMs > 1200L)) {
+                    phase = Phase.READY
+                }
+            }
+        }
+        prevHipY = hipY
+        return a
+    }
+}
+
+/** Simple cadence counter for running / rope skipping modes. */
+class CadenceTracker {
+    private val events = ArrayDeque<Long>()
+    var cadence = 0
+        private set
+    var count = 0
+        private set
+
+    fun update(kneeAngle: Float, nowMs: Long) {
+        if (kneeAngle < 118f) {
+            if (events.isEmpty() || nowMs - events.last() > 180L) {
+                events.addLast(nowMs)
+                count++
+            }
+        }
+        while (events.isNotEmpty() && nowMs - events.first() > 10_000L) events.removeFirst()
+        if (events.size >= 2) {
+            val span = (events.last() - events.first()).coerceAtLeast(1L)
+            cadence = (((events.size - 1) * 60_000f) / span).roundToInt()
+        }
+    }
+
+    fun reset() {
+        events.clear()
+        cadence = 0
+        count = 0
+    }
+}
+
+/** Visual helper: length of a segment in aspect-corrected normalized coordinates. */
+fun segmentLength(a: JointPoint, b: JointPoint, aspect: Float): Float {
+    val dx = (a.x - b.x) * aspect
+    val dy = a.y - b.y
+    return sqrt(dx * dx + dy * dy)
+}

@@ -1,1 +1,61 @@
-cGx1Z2lucyB7CiAgICBpZCgiY29tLmFuZHJvaWQuYXBwbGljYXRpb24iKQogICAgaWQoIm9yZy5qZXRicmFpbnMua290bGluLmFuZHJvaWQiKQp9CgphbmRyb2lkIHsKICAgIG5hbWVzcGFjZSA9ICJjb20uanVtcGFpLm1vY2FwIgogICAgY29tcGlsZVNkayA9IDM0CgogICAgZGVmYXVsdENvbmZpZyB7CiAgICAgICAgYXBwbGljYXRpb25JZCA9ICJjb20uanVtcGFpLm1vY2FwIgogICAgICAgIG1pblNkayA9IDI0CiAgICAgICAgdGFyZ2V0U2RrID0gMzQKICAgICAgICB2ZXJzaW9uQ29kZSA9IDEKICAgICAgICB2ZXJzaW9uTmFtZSA9ICIxLjAuMCIKICAgICAgICBuZGsgewogICAgICAgICAgICBhYmlGaWx0ZXJzICs9IGxpc3RPZigiYXJtNjQtdjhhIiwgImFybWVhYmktdjdhIikKICAgICAgICB9CiAgICB9CgogICAgYnVpbGRUeXBlcyB7CiAgICAgICAgcmVsZWFzZSB7CiAgICAgICAgICAgIGlzTWluaWZ5RW5hYmxlZCA9IGZhbHNlCiAgICAgICAgICAgIHByb2d1YXJkRmlsZXMoZ2V0RGVmYXVsdFByb2d1YXJkRmlsZSgicHJvZ3VhcmQtYW5kcm9pZC1vcHRpbWl6ZS50eHQiKSwgInByb2d1YXJkLXJ1bGVzLnBybyIpCiAgICAgICAgfQogICAgfQoKICAgIGNvbXBpbGVPcHRpb25zIHsKICAgICAgICBzb3VyY2VDb21wYXRpYmlsaXR5ID0gSmF2YVZlcnNpb24uVkVSU0lPTl8xNwogICAgICAgIHRhcmdldENvbXBhdGliaWxpdHkgPSBKYXZhVmVyc2lvbi5WRVJTSU9OXzE3CiAgICB9CiAgICBrb3RsaW5PcHRpb25zIHsKICAgICAgICBqdm1UYXJnZXQgPSAiMTciCiAgICB9CiAgICBidWlsZEZlYXR1cmVzIHsKICAgICAgICB2aWV3QmluZGluZyA9IGZhbHNlCiAgICB9CiAgICBwYWNrYWdpbmcgewogICAgICAgIHJlc291cmNlcyB7CiAgICAgICAgICAgIGV4Y2x1ZGVzICs9ICIvTUVUQS1JTkYve0FMMi4wLExHUEwyLjF9IgogICAgICAgIH0KICAgIH0KfQoKZGVwZW5kZW5jaWVzIHsKICAgIGltcGxlbWVudGF0aW9uKCJhbmRyb2lkeC5jb3JlOmNvcmUta3R4OjEuMTMuMSIpCiAgICBpbXBsZW1lbnRhdGlvbigiYW5kcm9pZHguYXBwY29tcGF0OmFwcGNvbXBhdDoxLjcuMCIpCiAgICBpbXBsZW1lbnRhdGlvbigiY29tLmdvb2dsZS5hbmRyb2lkLm1hdGVyaWFsOm1hdGVyaWFsOjEuMTIuMCIpCiAgICBpbXBsZW1lbnRhdGlvbigiYW5kcm9pZHguY29uc3RyYWludGxheW91dDpjb25zdHJhaW50bGF5b3V0OjIuMS40IikKICAgIGltcGxlbWVudGF0aW9uKCJhbmRyb2lkeC5saWZlY3ljbGU6bGlmZWN5Y2xlLXJ1bnRpbWUta3R4OjIuOC42IikKCiAgICAvLyBDYW1lcmFYOiDlkI7lj7DpgJDluKfliIbmnpAKICAgIHZhbCBjYW1lcmF4VmVyc2lvbiA9ICIxLjMuNCIKICAgIGltcGxlbWVudGF0aW9uKCJhbmRyb2lkeC5jYW1lcmE6Y2FtZXJhLWNvcmU6JGNhbWVyYXhWZXJzaW9uIikKICAgIGltcGxlbWVudGF0aW9uKCJhbmRyb2lkeC5jYW1lcmE6Y2FtZXJhLWNhbWVyYTI6JGNhbWVyYXhWZXJzaW9uIikKICAgIGltcGxlbWVudGF0aW9uKCJhbmRyb2lkeC5jYW1lcmE6Y2FtZXJhLWxpZmVjeWNsZTokY2FtZXJheFZlcnNpb24iKQogICAgaW1wbGVtZW50YXRpb24oImFuZHJvaWR4LmNhbWVyYTpjYW1lcmEtdmlldzokY2FtZXJheFZlcnNpb24iKQoKICAgIC8vIE1lZGlhUGlwZSBUYXNrcyBWaXNpb246IOerr+S+p+emu+e6v+Wnv+aAgeS8sOiuoe+8iExpdGUg5qih5Z6L6ZqPIEFQSyDlhoXnva7vvIkKICAgIGltcGxlbWVudGF0aW9uKCJjb20uZ29vZ2xlLm1lZGlhcGlwZTp0YXNrcy12aXNpb246MC4xMC4yMSIpCn0K
+plugins {
+    id("com.android.application")
+    id("org.jetbrains.kotlin.android")
+}
+
+android {
+    namespace = "com.jumpai.mocap"
+    compileSdk = 34
+
+    defaultConfig {
+        applicationId = "com.jumpai.mocap"
+        minSdk = 24
+        targetSdk = 34
+        versionCode = 1
+        versionName = "1.0.0"
+        ndk {
+            abiFilters += listOf("arm64-v8a", "armeabi-v7a")
+        }
+    }
+
+    buildTypes {
+        release {
+            isMinifyEnabled = false
+            proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
+    kotlinOptions {
+        jvmTarget = "17"
+    }
+    buildFeatures {
+        viewBinding = false
+    }
+    packaging {
+        resources {
+            excludes += "/META-INF/{AL2.0,LGPL2.1}"
+        }
+    }
+}
+
+dependencies {
+    implementation("androidx.core:core-ktx:1.13.1")
+    implementation("androidx.appcompat:appcompat:1.7.0")
+    implementation("com.google.android.material:material:1.12.0")
+    implementation("androidx.constraintlayout:constraintlayout:2.1.4")
+    implementation("androidx.lifecycle:lifecycle-runtime-ktx:2.8.6")
+
+    // CameraX: 后台逐帧分析
+    val cameraxVersion = "1.3.4"
+    implementation("androidx.camera:camera-core:$cameraxVersion")
+    implementation("androidx.camera:camera-camera2:$cameraxVersion")
+    implementation("androidx.camera:camera-lifecycle:$cameraxVersion")
+    implementation("androidx.camera:camera-view:$cameraxVersion")
+
+    // MediaPipe Tasks Vision: 端侧离线姿态估计（Lite 模型随 APK 内置）
+    implementation("com.google.mediapipe:tasks-vision:0.10.21")
+}

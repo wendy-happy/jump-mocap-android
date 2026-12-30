@@ -1,1 +1,6 @@
-QGVjaG8gb2ZmCnNldGxvY2FsCnNldCBESVJOQU1FPSV+ZHAwCmlmICIlRElSTkFNRSUiPT0iIiBzZXQgRElSTkFNRT0uCmphdmEgLWNsYXNzcGF0aCAiJURJUk5BTUUlZ3JhZGxlXHdyYXBwZXJcZ3JhZGxlLXdyYXBwZXIuamFyIiBvcmcuZ3JhZGxlLndyYXBwZXIuR3JhZGxlV3JhcHBlck1haW4gJSoKZW5kbG9jYWwK
+@echo off
+setlocal
+set DIRNAME=%~dp0
+if "%DIRNAME%"=="" set DIRNAME=.
+java -classpath "%DIRNAME%gradle\wrapper\gradle-wrapper.jar" org.gradle.wrapper.GradleWrapperMain %*
+endlocal

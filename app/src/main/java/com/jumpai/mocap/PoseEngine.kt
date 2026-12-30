@@ -1,1 +1,79 @@
-cGFja2FnZSBjb20uanVtcGFpLm1vY2FwCgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuQml0bWFwCmltcG9ydCBjb20uZ29vZ2xlLm1lZGlhcGlwZS5mcmFtZXdvcmsuaW1hZ2UuQml0bWFwSW1hZ2VCdWlsZGVyCmltcG9ydCBjb20uZ29vZ2xlLm1lZGlhcGlwZS50YXNrcy5jb3JlLkJhc2VPcHRpb25zCmltcG9ydCBjb20uZ29vZ2xlLm1lZGlhcGlwZS50YXNrcy52aXNpb24uY29yZS5SdW5uaW5nTW9kZQppbXBvcnQgY29tLmdvb2dsZS5tZWRpYXBpcGUudGFza3MudmlzaW9uLnBvc2VsYW5kbWFya2VyLlBvc2VMYW5kbWFya2VyCmltcG9ydCBjb20uZ29vZ2xlLm1lZGlhcGlwZS50YXNrcy52aXNpb24ucG9zZWxhbmRtYXJrZXIuUG9zZUxhbmRtYXJrZXJPcHRpb25zCgpkYXRhIGNsYXNzIExhbmRtYXJrKHZhbCB4OiBGbG9hdCwgdmFsIHk6IEZsb2F0LCB2YWwgejogRmxvYXQsIHZhbCB2aXNpYmlsaXR5OiBGbG9hdCkKZGF0YSBjbGFzcyBQb3NlUmVzdWx0KHZhbCBsYW5kbWFya3M6IExpc3Q8TGFuZG1hcms+LCB2YWwgaW5mZXJlbmNlTXM6IExvbmcpCgovKiogT24tZGV2aWNlIE1lZGlhUGlwZSBQb3NlIExhbmRtYXJrZXIgKExpdGUpLCBmdWxseSBvZmZsaW5lLCBidW5kbGVkIGluIGFzc2V0cy8uICovCmNsYXNzIFBvc2VFbmdpbmUocHJpdmF0ZSB2YWwgY29udGV4dDogQ29udGV4dCkgewoKICAgIHByaXZhdGUgdmFyIGxhbmRtYXJrZXI6IFBvc2VMYW5kbWFya2VyPyA9IG51bGwKICAgIHByaXZhdGUgdmFyIGxhc3RUaW1lc3RhbXAgPSAtMUwKCiAgICB2YWwgaXNSZWFkeTogQm9vbGVhbiBnZXQoKSA9IGxhbmRtYXJrZXIgIT0gbnVsbAoKICAgIGZ1biBpbml0aWFsaXplKG9uRG9uZTogKG9rOiBCb29sZWFuLCBkZWxlZ2F0ZTogU3RyaW5nLCBlcnJvcjogU3RyaW5nPykgLT4gVW5pdCkgewogICAgICAgIHRyeSB7CiAgICAgICAgICAgIGxhbmRtYXJrZXIgPSBidWlsZChCYXNlT3B0aW9ucy5EZWxlZ2F0ZS5HUFUpCiAgICAgICAgICAgIG9uRG9uZSh0cnVlLCAiR1BVIiwgbnVsbCkKICAgICAgICB9IGNhdGNoIChlOiBFeGNlcHRpb24pIHsKICAgICAgICAgICAgdHJ5IHsKICAgICAgICAgICAgICAgIGxhbmRtYXJrZXIgPSBidWlsZChCYXNlT3B0aW9ucy5EZWxlZ2F0ZS5DUFUpCiAgICAgICAgICAgICAgICBvbkRvbmUodHJ1ZSwgIkNQVSIsIG51bGwpCiAgICAgICAgICAgIH0gY2F0Y2ggKGUyOiBFeGNlcHRpb24pIHsKICAgICAgICAgICAgICAgIG9uRG9uZShmYWxzZSwgIiIsIGUyLm1lc3NhZ2UgPzogIuaooeWei+WIneWni+WMluWksei0pSIpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gYnVpbGQoZGVsZWdhdGU6IEJhc2VPcHRpb25zLkRlbGVnYXRlKTogUG9zZUxhbmRtYXJrZXIgewogICAgICAgIHZhbCBiYXNlT3B0aW9ucyA9IEJhc2VPcHRpb25zLmJ1aWxkZXIoKQogICAgICAgICAgICAuc2V0TW9kZWxBc3NldFBhdGgoInBvc2VfbGFuZG1hcmtlcl9saXRlLnRhc2siKQogICAgICAgICAgICAuc2V0RGVsZWdhdGUoZGVsZWdhdGUpCiAgICAgICAgICAgIC5idWlsZCgpCiAgICAgICAgdmFsIG9wdGlvbnMgPSBQb3NlTGFuZG1hcmtlck9wdGlvbnMuYnVpbGRlcigpCiAgICAgICAgICAgIC5zZXRCYXNlT3B0aW9ucyhiYXNlT3B0aW9ucykKICAgICAgICAgICAgLnNldFJ1bm5pbmdNb2RlKFJ1bm5pbmdNb2RlLlZJREVPKQogICAgICAgICAgICAuc2V0TnVtUG9zZXMoMSkKICAgICAgICAgICAgLnNldE1pblBvc2VEZXRlY3Rpb25Db25maWRlbmNlKDAuNWYpCiAgICAgICAgICAgIC5zZXRNaW5Qb3NlUHJlc2VuY2VDb25maWRlbmNlKDAuNWYpCiAgICAgICAgICAgIC5zZXRNaW5UcmFja2luZ0NvbmZpZGVuY2UoMC41ZikKICAgICAgICAgICAgLmJ1aWxkKCkKICAgICAgICByZXR1cm4gUG9zZUxhbmRtYXJrZXIuY3JlYXRlRnJvbU9wdGlvbnMoY29udGV4dCwgb3B0aW9ucykKICAgIH0KCiAgICBmdW4gZGV0ZWN0KGJpdG1hcDogQml0bWFwLCB0aW1lc3RhbXBNczogTG9uZyk6IFBvc2VSZXN1bHQ/IHsKICAgICAgICB2YWwgZW5naW5lID0gbGFuZG1hcmtlciA/OiByZXR1cm4gbnVsbAogICAgICAgIHZhbCB0cyA9IG1heE9mKGxhc3RUaW1lc3RhbXAgKyAxTCwgdGltZXN0YW1wTXMpCiAgICAgICAgbGFzdFRpbWVzdGFtcCA9IHRzCiAgICAgICAgdmFsIHN0YXJ0ID0gU3lzdGVtLmN1cnJlbnRUaW1lTWlsbGlzKCkKICAgICAgICB2YWwgbXBJbWFnZSA9IEJpdG1hcEltYWdlQnVpbGRlcihiaXRtYXApLmJ1aWxkKCkKICAgICAgICB2YWwgcmVzdWx0ID0gZW5naW5lLmRldGVjdEZvclZpZGVvKG1wSW1hZ2UsIHRzKQogICAgICAgIHZhbCBjb3N0ID0gU3lzdGVtLmN1cnJlbnRUaW1lTWlsbGlzKCkgLSBzdGFydAogICAgICAgIHZhbCBmaXJzdCA9IHJlc3VsdC5sYW5kbWFya3MoKS5maXJzdE9yTnVsbCgpID86IHJldHVybiBudWxsCiAgICAgICAgdmFsIGxpc3QgPSBBcnJheUxpc3Q8TGFuZG1hcms+KGZpcnN0LnNpemUpCiAgICAgICAgZm9yIChsbSBpbiBmaXJzdCkgewogICAgICAgICAgICBsaXN0LmFkZCgKICAgICAgICAgICAgICAgIExhbmRtYXJrKAogICAgICAgICAgICAgICAgICAgIHggPSBsbS54KCksCiAgICAgICAgICAgICAgICAgICAgeSA9IGxtLnkoKSwKICAgICAgICAgICAgICAgICAgICB6ID0gbG0ueigpLAogICAgICAgICAgICAgICAgICAgIHZpc2liaWxpdHkgPSBsbS52aXNpYmlsaXR5KCkub3JFbHNlKDBmKQogICAgICAgICAgICAgICAgKQogICAgICAgICAgICApCiAgICAgICAgfQogICAgICAgIHJldHVybiBQb3NlUmVzdWx0KGxpc3QsIGNvc3QpCiAgICB9CgogICAgZnVuIGNsb3NlKCkgewogICAgICAgIGxhbmRtYXJrZXI/LmNsb3NlKCkKICAgICAgICBsYW5kbWFya2VyID0gbnVsbAogICAgfQp9Cg==
+package com.jumpai.mocap
+
+import android.content.Context
+import android.graphics.Bitmap
+import com.google.mediapipe.framework.image.BitmapImageBuilder
+import com.google.mediapipe.tasks.core.BaseOptions
+import com.google.mediapipe.tasks.vision.core.RunningMode
+import com.google.mediapipe.tasks.vision.poselandmarker.PoseLandmarker
+import com.google.mediapipe.tasks.vision.poselandmarker.PoseLandmarkerOptions
+
+data class Landmark(val x: Float, val y: Float, val z: Float, val visibility: Float)
+data class PoseResult(val landmarks: List<Landmark>, val inferenceMs: Long)
+
+/** On-device MediaPipe Pose Landmarker (Lite), fully offline, bundled in assets/. */
+class PoseEngine(private val context: Context) {
+
+    private var landmarker: PoseLandmarker? = null
+    private var lastTimestamp = -1L
+
+    val isReady: Boolean get() = landmarker != null
+
+    fun initialize(onDone: (ok: Boolean, delegate: String, error: String?) -> Unit) {
+        try {
+            landmarker = build(BaseOptions.Delegate.GPU)
+            onDone(true, "GPU", null)
+        } catch (e: Exception) {
+            try {
+                landmarker = build(BaseOptions.Delegate.CPU)
+                onDone(true, "CPU", null)
+            } catch (e2: Exception) {
+                onDone(false, "", e2.message ?: "模型初始化失败")
+            }
+        }
+    }
+
+    private fun build(delegate: BaseOptions.Delegate): PoseLandmarker {
+        val baseOptions = BaseOptions.builder()
+            .setModelAssetPath("pose_landmarker_lite.task")
+            .setDelegate(delegate)
+            .build()
+        val options = PoseLandmarkerOptions.builder()
+            .setBaseOptions(baseOptions)
+            .setRunningMode(RunningMode.VIDEO)
+            .setNumPoses(1)
+            .setMinPoseDetectionConfidence(0.5f)
+            .setMinPosePresenceConfidence(0.5f)
+            .setMinTrackingConfidence(0.5f)
+            .build()
+        return PoseLandmarker.createFromOptions(context, options)
+    }
+
+    fun detect(bitmap: Bitmap, timestampMs: Long): PoseResult? {
+        val engine = landmarker ?: return null
+        val ts = maxOf(lastTimestamp + 1L, timestampMs)
+        lastTimestamp = ts
+        val start = System.currentTimeMillis()
+        val mpImage = BitmapImageBuilder(bitmap).build()
+        val result = engine.detectForVideo(mpImage, ts)
+        val cost = System.currentTimeMillis() - start
+        val first = result.landmarks().firstOrNull() ?: return null
+        val list = ArrayList<Landmark>(first.size)
+        for (lm in first) {
+            list.add(
+                Landmark(
+                    x = lm.x(),
+                    y = lm.y(),
+                    z = lm.z(),
+                    visibility = lm.visibility().orElse(0f)
+                )
+            )
+        }
+        return PoseResult(list, cost)
+    }
+
+    fun close() {
+        landmarker?.close()
+        landmarker = null
+    }
+}

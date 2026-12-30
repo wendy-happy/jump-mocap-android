@@ -1,1 +1,277 @@
-cGFja2FnZSBjb20uanVtcGFpLm1vY2FwCgppbXBvcnQgYW5kcm9pZC5NYW5pZmVzdAppbXBvcnQgYW5kcm9pZC5jb250ZW50LnBtLlBhY2thZ2VNYW5hZ2VyCmltcG9ydCBhbmRyb2lkLm9zLkJ1bmRsZQppbXBvcnQgYW5kcm9pZC53aWRnZXQuQnV0dG9uCmltcG9ydCBhbmRyb2lkLndpZGdldC5MaW5lYXJMYXlvdXQKaW1wb3J0IGFuZHJvaWQud2lkZ2V0LlRleHRWaWV3CmltcG9ydCBhbmRyb2lkLndpZGdldC5Ub2FzdAppbXBvcnQgYW5kcm9pZHguYWN0aXZpdHkucmVzdWx0LmNvbnRyYWN0LkFjdGl2aXR5UmVzdWx0Q29udHJhY3RzCmltcG9ydCBhbmRyb2lkeC5hcHBjb21wYXQuYXBwLkFwcENvbXBhdEFjdGl2aXR5CmltcG9ydCBhbmRyb2lkeC5jYW1lcmEuY29yZS5Bc3BlY3RSYXRpbwppbXBvcnQgYW5kcm9pZHguY2FtZXJhLmNvcmUuQ2FtZXJhU2VsZWN0b3IKaW1wb3J0IGFuZHJvaWR4LmNhbWVyYS5jb3JlLkltYWdlQW5hbHlzaXMKaW1wb3J0IGFuZHJvaWR4LmNhbWVyYS5jb3JlLlByZXZpZXcKaW1wb3J0IGFuZHJvaWR4LmNhbWVyYS5saWZlY3ljbGUuUHJvY2Vzc0NhbWVyYVByb3ZpZGVyCmltcG9ydCBhbmRyb2lkeC5jYW1lcmEudmlldy5QcmV2aWV3VmlldwppbXBvcnQgYW5kcm9pZHguY29yZS5jb250ZW50LkNvbnRleHRDb21wYXQKaW1wb3J0IGphdmEuaW8uRmlsZQppbXBvcnQgamF2YS50ZXh0LlNpbXBsZURhdGVGb3JtYXQKaW1wb3J0IGphdmEudXRpbC5EYXRlCmltcG9ydCBqYXZhLnV0aWwuTG9jYWxlCmltcG9ydCBqYXZhLnV0aWwuY29uY3VycmVudC5FeGVjdXRvclNlcnZpY2UKaW1wb3J0IGphdmEudXRpbC5jb25jdXJyZW50LkV4ZWN1dG9ycwppbXBvcnQga290bGluLm1hdGgubWF4CgpjbGFzcyBNYWluQWN0aXZpdHkgOiBBcHBDb21wYXRBY3Rpdml0eSgpIHsKCiAgICBwcml2YXRlIGxhdGVpbml0IHZhciBwcmV2aWV3VmlldzogUHJldmlld1ZpZXcKICAgIHByaXZhdGUgbGF0ZWluaXQgdmFyIG92ZXJsYXlWaWV3OiBPdmVybGF5VmlldwogICAgcHJpdmF0ZSBsYXRlaW5pdCB2YXIgc3RhdHVzVGV4dDogVGV4dFZpZXcKICAgIHByaXZhdGUgbGF0ZWluaXQgdmFyIHJlcG9ydFBhbmVsOiBMaW5lYXJMYXlvdXQKICAgIHByaXZhdGUgbGF0ZWluaXQgdmFyIHJlcG9ydFRpdGxlOiBUZXh0VmlldwogICAgcHJpdmF0ZSBsYXRlaW5pdCB2YXIgcmVwb3J0TWV0cmljczogVGV4dFZpZXcKICAgIHByaXZhdGUgbGF0ZWluaXQgdmFyIHJlcG9ydEFkdmljZXM6IFRleHRWaWV3CgogICAgcHJpdmF0ZSBsYXRlaW5pdCB2YXIgZW5naW5lOiBQb3NlRW5naW5lCiAgICBwcml2YXRlIGxhdGVpbml0IHZhciBhbmFseXNpc0V4ZWN1dG9yOiBFeGVjdXRvclNlcnZpY2UKICAgIHByaXZhdGUgdmFsIGp1bXBBbmFseXplciA9IEp1bXBBbmFseXplcigpCiAgICBwcml2YXRlIHZhbCBjYWRlbmNlID0gQ2FkZW5jZVRyYWNrZXIoKQoKICAgIHByaXZhdGUgdmFyIG1vZGUgPSBTcG9ydE1vZGUuTE9OR19KVU1QCiAgICBwcml2YXRlIHZhciB1c2VGcm9udENhbWVyYSA9IGZhbHNlCiAgICBwcml2YXRlIHZhciBzaG93R2hvc3QgPSB0cnVlCiAgICBwcml2YXRlIHZhciBydW5uaW5nID0gdHJ1ZQogICAgcHJpdmF0ZSB2YXIgZGVsZWdhdGVOYW1lID0gIkdQVSIKICAgIHByaXZhdGUgdmFyIGZwcyA9IDBmCiAgICBwcml2YXRlIHZhciBsYXN0RnJhbWVUcyA9IC0xTAogICAgcHJpdmF0ZSB2YXIgbGFzdFJlcG9ydFN0YW1wID0gMEwKCiAgICBwcml2YXRlIHZhbCByZXF1ZXN0Q2FtZXJhID0gcmVnaXN0ZXJGb3JBY3Rpdml0eVJlc3VsdCgKICAgICAgICBBY3Rpdml0eVJlc3VsdENvbnRyYWN0cy5SZXF1ZXN0UGVybWlzc2lvbigpCiAgICApIHsgZ3JhbnRlZCAtPgogICAgICAgIGlmIChncmFudGVkKSBzdGFydENhbWVyYSgpIGVsc2Ugc3RhdHVzVGV4dC50ZXh0ID0gIumcgOimgeaOiOS6iOaRhOWDj+WktOadg+mZkOaJjeiDveWunuaXtuWIhuaekCIKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25DcmVhdGUoc2F2ZWRJbnN0YW5jZVN0YXRlOiBCdW5kbGU/KSB7CiAgICAgICAgc3VwZXIub25DcmVhdGUoc2F2ZWRJbnN0YW5jZVN0YXRlKQogICAgICAgIHNldENvbnRlbnRWaWV3KFIubGF5b3V0LmFjdGl2aXR5X21haW4pCgogICAgICAgIHByZXZpZXdWaWV3ID0gZmluZFZpZXdCeUlkKFIuaWQucHJldmlld1ZpZXcpCiAgICAgICAgb3ZlcmxheVZpZXcgPSBmaW5kVmlld0J5SWQoUi5pZC5vdmVybGF5VmlldykKICAgICAgICBzdGF0dXNUZXh0ID0gZmluZFZpZXdCeUlkKFIuaWQuc3RhdHVzVGV4dCkKICAgICAgICByZXBvcnRQYW5lbCA9IGZpbmRWaWV3QnlJZChSLmlkLnJlcG9ydFBhbmVsKQogICAgICAgIHJlcG9ydFRpdGxlID0gZmluZFZpZXdCeUlkKFIuaWQucmVwb3J0VGl0bGUpCiAgICAgICAgcmVwb3J0TWV0cmljcyA9IGZpbmRWaWV3QnlJZChSLmlkLnJlcG9ydE1ldHJpY3MpCiAgICAgICAgcmVwb3J0QWR2aWNlcyA9IGZpbmRWaWV3QnlJZChSLmlkLnJlcG9ydEFkdmljZXMpCgogICAgICAgIGVuZ2luZSA9IFBvc2VFbmdpbmUodGhpcykKICAgICAgICBhbmFseXNpc0V4ZWN1dG9yID0gRXhlY3V0b3JzLm5ld1NpbmdsZVRocmVhZEV4ZWN1dG9yKCkKCiAgICAgICAgdmFsIGJ0bk1vZGVKdW1wID0gZmluZFZpZXdCeUlkPEJ1dHRvbj4oUi5pZC5idG5Nb2RlSnVtcCkKICAgICAgICB2YWwgYnRuTW9kZVJ1biA9IGZpbmRWaWV3QnlJZDxCdXR0b24+KFIuaWQuYnRuTW9kZVJ1bikKICAgICAgICB2YWwgYnRuTW9kZVJvcGUgPSBmaW5kVmlld0J5SWQ8QnV0dG9uPihSLmlkLmJ0bk1vZGVSb3BlKQogICAgICAgIHZhbCBidG5HaG9zdCA9IGZpbmRWaWV3QnlJZDxCdXR0b24+KFIuaWQuYnRuR2hvc3QpCiAgICAgICAgdmFsIGJ0bkNhbWVyYSA9IGZpbmRWaWV3QnlJZDxCdXR0b24+KFIuaWQuYnRuQ2FtZXJhKQogICAgICAgIHZhbCBidG5GcmVlemUgPSBmaW5kVmlld0J5SWQ8QnV0dG9uPihSLmlkLmJ0bkZyZWV6ZSkKICAgICAgICB2YWwgYnRuUmVzZXQgPSBmaW5kVmlld0J5SWQ8QnV0dG9uPihSLmlkLmJ0blJlc2V0KQogICAgICAgIHZhbCBidG5SZXBvcnQgPSBmaW5kVmlld0J5SWQ8QnV0dG9uPihSLmlkLmJ0blJlcG9ydCkKICAgICAgICB2YWwgYnRuU2F2ZSA9IGZpbmRWaWV3QnlJZDxCdXR0b24+KFIuaWQuYnRuU2F2ZSkKICAgICAgICB2YWwgYnRuQ2xvc2VSZXBvcnQgPSBmaW5kVmlld0J5SWQ8QnV0dG9uPihSLmlkLmJ0bkNsb3NlUmVwb3J0KQoKICAgICAgICBmdW4gc2VsZWN0TW9kZShtOiBTcG9ydE1vZGUpIHsKICAgICAgICAgICAgbW9kZSA9IG0KICAgICAgICAgICAganVtcEFuYWx5emVyLnJlc2V0KCkKICAgICAgICAgICAgY2FkZW5jZS5yZXNldCgpCiAgICAgICAgICAgIGJ0bk1vZGVKdW1wLnNldEJhY2tncm91bmRDb2xvcihpZiAobSA9PSBTcG9ydE1vZGUuTE9OR19KVU1QKSAweEZGQjZGRjNCLnRvSW50KCkgZWxzZSAweEZGMjMzMjNELnRvSW50KCkpCiAgICAgICAgICAgIGJ0bk1vZGVSdW4uc2V0QmFja2dyb3VuZENvbG9yKGlmIChtID09IFNwb3J0TW9kZS5SVU5OSU5HKSAweEZGQjZGRjNCLnRvSW50KCkgZWxzZSAweEZGMjMzMjNELnRvSW50KCkpCiAgICAgICAgICAgIGJ0bk1vZGVSb3BlLnNldEJhY2tncm91bmRDb2xvcihpZiAobSA9PSBTcG9ydE1vZGUuUk9QRV9TS0lQKSAweEZGQjZGRjNCLnRvSW50KCkgZWxzZSAweEZGMjMzMjNELnRvSW50KCkpCiAgICAgICAgICAgIFRvYXN0Lm1ha2VUZXh0KHRoaXMsICLlt7LliIfmjaLvvJoke20ubGFiZWx9IiwgVG9hc3QuTEVOR1RIX1NIT1JUKS5zaG93KCkKICAgICAgICB9CiAgICAgICAgYnRuTW9kZUp1bXAuc2V0T25DbGlja0xpc3RlbmVyIHsgc2VsZWN0TW9kZShTcG9ydE1vZGUuTE9OR19KVU1QKSB9CiAgICAgICAgYnRuTW9kZVJ1bi5zZXRPbkNsaWNrTGlzdGVuZXIgeyBzZWxlY3RNb2RlKFNwb3J0TW9kZS5SVU5OSU5HKSB9CiAgICAgICAgYnRuTW9kZVJvcGUuc2V0T25DbGlja0xpc3RlbmVyIHsgc2VsZWN0TW9kZShTcG9ydE1vZGUuUk9QRV9TS0lQKSB9CiAgICAgICAgc2VsZWN0TW9kZShTcG9ydE1vZGUuTE9OR19KVU1QKQoKICAgICAgICBidG5HaG9zdC5zZXRPbkNsaWNrTGlzdGVuZXIgewogICAgICAgICAgICBzaG93R2hvc3QgPSAhc2hvd0dob3N0CiAgICAgICAgICAgIGJ0bkdob3N0LnRleHQgPSBpZiAoc2hvd0dob3N0KSAi5Y+g5b2xIE9OIiBlbHNlICLlj6DlvbEgT0ZGIgogICAgICAgIH0KICAgICAgICBidG5DYW1lcmEuc2V0T25DbGlja0xpc3RlbmVyIHsKICAgICAgICAgICAgdXNlRnJvbnRDYW1lcmEgPSAhdXNlRnJvbnRDYW1lcmEKICAgICAgICAgICAgcHJldmlld1ZpZXcucm90YXRpb25ZID0gaWYgKHVzZUZyb250Q2FtZXJhKSAxODBmIGVsc2UgMGYKICAgICAgICAgICAgc3RhcnRDYW1lcmEoKQogICAgICAgIH0KICAgICAgICBidG5GcmVlemUuc2V0T25DbGlja0xpc3RlbmVyIHsKICAgICAgICAgICAgdmFsIHIgPSBqdW1wQW5hbHl6ZXIuZnJlZXplQ3VycmVudEFzVGFrZW9mZigpCiAgICAgICAgICAgIGlmIChyICE9IG51bGwpIHsKICAgICAgICAgICAgICAgIHNob3dSZXBvcnQocikKICAgICAgICAgICAgICAgIFRvYXN0Lm1ha2VUZXh0KHRoaXMsICLlt7LlrprmoLzlvZPliY3otbfot7Pnnqzpl7QiLCBUb2FzdC5MRU5HVEhfU0hPUlQpLnNob3coKQogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgVG9hc3QubWFrZVRleHQodGhpcywgIuivt+WFiOermei/m+eUu+mdou+8jOiuqSBBSSDmjZXmjYnliLDkurrkvZMiLCBUb2FzdC5MRU5HVEhfU0hPUlQpLnNob3coKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIGJ0blJlc2V0LnNldE9uQ2xpY2tMaXN0ZW5lciB7CiAgICAgICAgICAgIGp1bXBBbmFseXplci5yZXNldCgpCiAgICAgICAgICAgIGNhZGVuY2UucmVzZXQoKQogICAgICAgICAgICByZXBvcnRQYW5lbC52aXNpYmlsaXR5ID0gYW5kcm9pZC52aWV3LlZpZXcuR09ORQogICAgICAgICAgICBUb2FzdC5tYWtlVGV4dCh0aGlzLCAi5bey6YeN572u77yM5YeG5aSH5LiL5LiA5qyh6K+V6LezIiwgVG9hc3QuTEVOR1RIX1NIT1JUKS5zaG93KCkKICAgICAgICB9CiAgICAgICAgYnRuUmVwb3J0LnNldE9uQ2xpY2tMaXN0ZW5lciB7CiAgICAgICAgICAgIHZhbCByID0ganVtcEFuYWx5emVyLmxhc3RSZXBvcnQKICAgICAgICAgICAgaWYgKHIgIT0gbnVsbCkgc2hvd1JlcG9ydChyKQogICAgICAgICAgICBlbHNlIFRvYXN0Lm1ha2VUZXh0KHRoaXMsICLov5jmsqHmnInlrozmiJDkuIDmrKHotbfot7PvvIzlhYjot7PkuIDmrKHmiJbngrnjgIzlrprmoLzotbfot7PjgI0iLCBUb2FzdC5MRU5HVEhfU0hPUlQpLnNob3coKQogICAgICAgIH0KICAgICAgICBidG5TYXZlLnNldE9uQ2xpY2tMaXN0ZW5lciB7IHNhdmVSZXBvcnQoKSB9CiAgICAgICAgYnRuQ2xvc2VSZXBvcnQuc2V0T25DbGlja0xpc3RlbmVyIHsgcmVwb3J0UGFuZWwudmlzaWJpbGl0eSA9IGFuZHJvaWQudmlldy5WaWV3LkdPTkUgfQoKICAgICAgICBlbmdpbmUuaW5pdGlhbGl6ZSB7IG9rLCBkZWxlZ2F0ZSwgZXJyIC0+CiAgICAgICAgICAgIHJ1bk9uVWlUaHJlYWQgewogICAgICAgICAgICAgICAgaWYgKG9rKSB7CiAgICAgICAgICAgICAgICAgICAgZGVsZWdhdGVOYW1lID0gZGVsZWdhdGUKICAgICAgICAgICAgICAgICAgICBzdGF0dXNUZXh0LnZpc2liaWxpdHkgPSBhbmRyb2lkLnZpZXcuVmlldy5HT05FCiAgICAgICAgICAgICAgICAgICAgaWYgKENvbnRleHRDb21wYXQuY2hlY2tTZWxmUGVybWlzc2lvbih0aGlzLCBNYW5pZmVzdC5wZXJtaXNzaW9uLkNBTUVSQSkKICAgICAgICAgICAgICAgICAgICAgICAgPT0gUGFja2FnZU1hbmFnZXIuUEVSTUlTU0lPTl9HUkFOVEVECiAgICAgICAgICAgICAgICAgICAgKSBzdGFydENhbWVyYSgpIGVsc2UgcmVxdWVzdENhbWVyYS5sYXVuY2goTWFuaWZlc3QucGVybWlzc2lvbi5DQU1FUkEpCiAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgIHN0YXR1c1RleHQudGV4dCA9ICLmqKHlnovliqDovb3lpLHotKXvvJokZXJyIgogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIHN0YXJ0Q2FtZXJhKCkgewogICAgICAgIHZhbCBwcm92aWRlckZ1dHVyZSA9IFByb2Nlc3NDYW1lcmFQcm92aWRlci5nZXRJbnN0YW5jZSh0aGlzKQogICAgICAgIHByb3ZpZGVyRnV0dXJlLmFkZExpc3RlbmVyKHsKICAgICAgICAgICAgdHJ5IHsKICAgICAgICAgICAgICAgIHZhbCBwcm92aWRlciA9IHByb3ZpZGVyRnV0dXJlLmdldCgpCiAgICAgICAgICAgICAgICB2YWwgcHJldmlldyA9IFByZXZpZXcuQnVpbGRlcigpCiAgICAgICAgICAgICAgICAgICAgLnNldFRhcmdldEFzcGVjdFJhdGlvKEFzcGVjdFJhdGlvLlJBVElPXzRfMykKICAgICAgICAgICAgICAgICAgICAuYnVpbGQoKQogICAgICAgICAgICAgICAgICAgIC5hbHNvIHsgaXQuc2V0U3VyZmFjZVByb3ZpZGVyKHByZXZpZXdWaWV3LnN1cmZhY2VQcm92aWRlcikgfQoKICAgICAgICAgICAgICAgIHZhbCBhbmFseXNpcyA9IEltYWdlQW5hbHlzaXMuQnVpbGRlcigpCiAgICAgICAgICAgICAgICAgICAgLnNldFRhcmdldEFzcGVjdFJhdGlvKEFzcGVjdFJhdGlvLlJBVElPXzRfMykKICAgICAgICAgICAgICAgICAgICAuc2V0QmFja3ByZXNzdXJlU3RyYXRlZ3koSW1hZ2VBbmFseXNpcy5TVFJBVEVHWV9LRUVQX09OTFlfTEFURVNUKQogICAgICAgICAgICAgICAgICAgIC5zZXRPdXRwdXRJbWFnZUZvcm1hdChJbWFnZUFuYWx5c2lzLk9VVFBVVF9JTUFHRV9GT1JNQVRfWVVWXzQyMF84ODgpCiAgICAgICAgICAgICAgICAgICAgLmJ1aWxkKCkKCiAgICAgICAgICAgICAgICBhbmFseXNpcy5zZXRBbmFseXplcihhbmFseXNpc0V4ZWN1dG9yKSB7IHByb3h5IC0+IHByb2Nlc3NGcmFtZShwcm94eSkgfQoKICAgICAgICAgICAgICAgIHZhbCBzZWxlY3RvciA9IGlmICh1c2VGcm9udENhbWVyYSkgQ2FtZXJhU2VsZWN0b3IuREVGQVVMVF9GUk9OVF9DQU1FUkEKICAgICAgICAgICAgICAgIGVsc2UgQ2FtZXJhU2VsZWN0b3IuREVGQVVMVF9CQUNLX0NBTUVSQQogICAgICAgICAgICAgICAgcHJvdmlkZXIudW5iaW5kQWxsKCkKICAgICAgICAgICAgICAgIHByb3ZpZGVyLmJpbmRUb0xpZmVjeWNsZSh0aGlzLCBzZWxlY3RvciwgcHJldmlldywgYW5hbHlzaXMpCiAgICAgICAgICAgICAgICBwcmV2aWV3Vmlldy5yb3RhdGlvblkgPSBpZiAodXNlRnJvbnRDYW1lcmEpIDE4MGYgZWxzZSAwZgogICAgICAgICAgICB9IGNhdGNoIChlOiBFeGNlcHRpb24pIHsKICAgICAgICAgICAgICAgIHJ1bk9uVWlUaHJlYWQgeyBzdGF0dXNUZXh0LnZpc2liaWxpdHkgPSBhbmRyb2lkLnZpZXcuVmlldy5WSVNJQkxFOyBzdGF0dXNUZXh0LnRleHQgPSAi55u45py65ZCv5Yqo5aSx6LSl77yaJHtlLm1lc3NhZ2V9IiB9CiAgICAgICAgICAgIH0KICAgICAgICB9LCBDb250ZXh0Q29tcGF0LmdldE1haW5FeGVjdXRvcih0aGlzKSkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBwcm9jZXNzRnJhbWUocHJveHk6IGFuZHJvaWR4LmNhbWVyYS5jb3JlLkltYWdlUHJveHkpIHsKICAgICAgICBpZiAoIXJ1bm5pbmcpIHsKICAgICAgICAgICAgcHJveHkuY2xvc2UoKQogICAgICAgICAgICByZXR1cm4KICAgICAgICB9CiAgICAgICAgdmFsIGJpdG1hcCA9IHRyeSB7CiAgICAgICAgICAgIEltYWdlVXRpbHMudG9CaXRtYXAocHJveHksIHVzZUZyb250Q2FtZXJhKQogICAgICAgIH0gY2F0Y2ggKGU6IEV4Y2VwdGlvbikgewogICAgICAgICAgICBwcm94eS5jbG9zZSgpCiAgICAgICAgICAgIHJldHVybgogICAgICAgIH0KICAgICAgICB2YWwgdyA9IGJpdG1hcC53aWR0aAogICAgICAgIHZhbCBoID0gYml0bWFwLmhlaWdodAogICAgICAgIHZhbCB0c01zID0gcHJveHkuaW1hZ2VJbmZvLnRpbWVzdGFtcCAvIDFfMDAwXzAwMEwKICAgICAgICB2YWwgcG9zZSA9IGVuZ2luZS5kZXRlY3QoYml0bWFwLCB0c01zKQogICAgICAgIHByb3h5LmNsb3NlKCkKCiAgICAgICAgdmFsIGR0ID0gdHNNcyAtIGxhc3RGcmFtZVRzCiAgICAgICAgaWYgKGR0IGluIDEuLjUwMCkgZnBzID0gZnBzICogMC44NWYgKyAoMTAwMGYgLyBkdCkgKiAwLjE1ZgogICAgICAgIGxhc3RGcmFtZVRzID0gdHNNcwoKICAgICAgICB2YXIgZ2VvbWV0cnk6IFBvc2VHZW9tZXRyeT8gPSBudWxsCiAgICAgICAgdmFyIGFuZ2xlczogQW5nbGVzPyA9IG51bGwKICAgICAgICBpZiAocG9zZSAhPSBudWxsKSB7CiAgICAgICAgICAgIGdlb21ldHJ5ID0gQmlvbWVjaGFuaWNzLmdlb21ldHJ5KHBvc2UubGFuZG1hcmtzLCB3LnRvRmxvYXQoKSAvIGgudG9GbG9hdCgpKQogICAgICAgICAgICBpZiAoZ2VvbWV0cnkgIT0gbnVsbCkgewogICAgICAgICAgICAgICAgdmFsIHJhdyA9IEJpb21lY2hhbmljcy5hbmdsZXMoZ2VvbWV0cnkpCiAgICAgICAgICAgICAgICBhbmdsZXMgPSBpZiAobW9kZSA9PSBTcG9ydE1vZGUuTE9OR19KVU1QKSB7CiAgICAgICAgICAgICAgICAgICAganVtcEFuYWx5emVyLnVwZGF0ZShyYXcsIGdlb21ldHJ5LmhpcC55LCBtYXhPZihnZW9tZXRyeS5hbmtsZS55LCBnZW9tZXRyeS5mb290LnkpLCB0c01zKQogICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICBjYWRlbmNlLnVwZGF0ZShyYXcua25lZSwgdHNNcykKICAgICAgICAgICAgICAgICAgICByYXcKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGp1bXBBbmFseXplci5sYXN0UmVwb3J0Py5sZXQgeyByZXAgLT4KICAgICAgICAgICAgICAgICAgICBpZiAocmVwLmNyZWF0ZWRBdE1zICE9IGxhc3RSZXBvcnRTdGFtcCkgewogICAgICAgICAgICAgICAgICAgICAgICBsYXN0UmVwb3J0U3RhbXAgPSByZXAuY3JlYXRlZEF0TXMKICAgICAgICAgICAgICAgICAgICAgICAgcnVuT25VaVRocmVhZCB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBzaG93UmVwb3J0KHJlcCkKICAgICAgICAgICAgICAgICAgICAgICAgICAgIFRvYXN0Lm1ha2VUZXh0KHRoaXMsICLotbfot7PliIbmnpDlrozmiJAgwrcg6K+E5YiGICR7cmVwLnNjb3JlfSIsIFRvYXN0LkxFTkdUSF9TSE9SVCkuc2hvdygpCiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CgogICAgICAgIHZhbCByZXBvcnQgPSBqdW1wQW5hbHl6ZXIubGFzdFJlcG9ydAogICAgICAgIHZhbCBzaG90ID0gT3ZlcmxheVZpZXcuUmVuZGVyU3RhdGUoCiAgICAgICAgICAgIGdlb21ldHJ5ID0gZ2VvbWV0cnksCiAgICAgICAgICAgIGFuZ2xlcyA9IGFuZ2xlcywKICAgICAgICAgICAgcGhhc2UgPSBqdW1wQW5hbHl6ZXIucGhhc2UsCiAgICAgICAgICAgIG1vZGUgPSBtb2RlLAogICAgICAgICAgICBmcHMgPSBmcHMsCiAgICAgICAgICAgIGluZmVyZW5jZU1zID0gcG9zZT8uaW5mZXJlbmNlTXMgPzogMEwsCiAgICAgICAgICAgIGRlbGVnYXRlID0gZGVsZWdhdGVOYW1lLAogICAgICAgICAgICB0YWtlb2ZmV2luZG93TXMgPSBqdW1wQW5hbHl6ZXIudGFrZW9mZldpbmRvd01zLAogICAgICAgICAgICBmbGlnaHRNcyA9IGp1bXBBbmFseXplci5mbGlnaHRNcywKICAgICAgICAgICAgY2FkZW5jZSA9IGNhZGVuY2UuY2FkZW5jZSwKICAgICAgICAgICAgc2hvd0dob3N0ID0gc2hvd0dob3N0LAogICAgICAgICAgICBpbWdXID0gdywKICAgICAgICAgICAgaW1nSCA9IGgsCiAgICAgICAgICAgIG1pcnJvclggPSBmYWxzZSwKICAgICAgICAgICAgcmVwb3J0ID0gcmVwb3J0CiAgICAgICAgKQogICAgICAgIHJ1bk9uVWlUaHJlYWQgeyBvdmVybGF5Vmlldy5yZW5kZXIoc2hvdCkgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIHNob3dSZXBvcnQocjogUmVwUmVwb3J0KSB7CiAgICAgICAgcmVwb3J0VGl0bGUudGV4dCA9ICLotbfot7Pnnqzpl7TliIbmnpDmiqXlkYogwrcg6K+E5YiGICR7ci5zY29yZX0iCiAgICAgICAgdmFsIGEgPSByLnRha2VvZmZBbmdsZXMKICAgICAgICByZXBvcnRNZXRyaWNzLnRleHQgPSAi5bGV6auLICUuMWbCsCAo5qCH5YeGIDE3MMKwKSDCtyDohp3ouazkvLggJS4xZsKwICgxNzXCsCkgwrcg6LidICUuMWbCsCAoMTY1wrApXG7ouazkvLggJHtyLnRha2VvZmZXaW5kb3dNc31tcyDCtyDohb7nqbogJHtyLmZsaWdodE1zfW1zIMK3IOWPguiAg+WinuebiiArJHtyLmVzdGltYXRlZEdhaW5DbX1jbSIKICAgICAgICAgICAgLmZvcm1hdChhLmhpcCwgYS5rbmVlLCBhLmFua2xlKQogICAgICAgIHJlcG9ydEFkdmljZXMudGV4dCA9IHIuYWR2aWNlcy5qb2luVG9TdHJpbmcoIlxuXG4iKSB7ICLigKIgJGl0IiB9CiAgICAgICAgcmVwb3J0UGFuZWwudmlzaWJpbGl0eSA9IGFuZHJvaWQudmlldy5WaWV3LlZJU0lCTEUKICAgIH0KCiAgICBwcml2YXRlIGZ1biBzYXZlUmVwb3J0KCkgewogICAgICAgIHZhbCByID0ganVtcEFuYWx5emVyLmxhc3RSZXBvcnQgPzogcmV0dXJuCiAgICAgICAgdmFsIGRpciA9IEZpbGUoZmlsZXNEaXIsICJyZXBvcnRzIikKICAgICAgICBkaXIubWtkaXJzKCkKICAgICAgICB2YWwgc3RhbXAgPSBTaW1wbGVEYXRlRm9ybWF0KCJ5eXl5TU1kZF9ISG1tc3MiLCBMb2NhbGUuQ0hJTkEpLmZvcm1hdChEYXRlKHIuY3JlYXRlZEF0TXMpKQogICAgICAgIHZhbCBhID0gci50YWtlb2ZmQW5nbGVzCiAgICAgICAgdmFsIHRleHQgPSBidWlsZFN0cmluZyB7CiAgICAgICAgICAgIGFwcGVuZCgi56uL5a6a6Lez6L+cIEFJIOWKqOaNleaKpeWRiiAkc3RhbXBcbiIpCiAgICAgICAgICAgIGFwcGVuZCgi6K+E5YiG77yaJHtyLnNjb3JlfVxuIikKICAgICAgICAgICAgYXBwZW5kKCLlsZXpq4vvvJolLjFmwrDvvIjlj4LogIMgMTcwwrDvvIlcbiIuZm9ybWF0KGEuaGlwKSkKICAgICAgICAgICAgYXBwZW5kKCLohp3ouazkvLjvvJolLjFmwrDvvIjlj4LogIMgMTc1wrDvvIlcbiIuZm9ybWF0KGEua25lZSkpCiAgICAgICAgICAgIGFwcGVuZCgi6Lid6Lms5Ly477yaJS4xZsKw77yI5Y+C6ICDIDE2NcKw77yJXG4iLmZvcm1hdChhLmFua2xlKSkKICAgICAgICAgICAgYXBwZW5kKCLouq/lubLliY3lgL7vvJolLjFmwrDvvIjlj4LogIMgMTjCsO+8iVxuIi5mb3JtYXQoYS50cnVua0xlYW4pKQogICAgICAgICAgICBhcHBlbmQoIuaRhuiHguinku+8miUuMWbCsO+8iOWPguiAgyAxNTXCsO+8iVxuIi5mb3JtYXQoYS5hcm1Td2luZykpCiAgICAgICAgICAgIGFwcGVuZCgi6Lms5Ly455So5pe277yaJHtyLnRha2VvZmZXaW5kb3dNc31tc++8jOiFvuepuu+8miR7ci5mbGlnaHRNc31tc1xuIikKICAgICAgICAgICAgYXBwZW5kKCLop5Lluqblr7nmoIflj4LogIPlop7nm4rvvJorJHtyLmVzdGltYXRlZEdhaW5DbX1jbe+8iOmdnueyvuehrua1i+i3ne+8iVxuXG7mlLnov5vlu7rorq7vvJpcbiIpCiAgICAgICAgICAgIHIuYWR2aWNlcy5mb3JFYWNoIHsgYXBwZW5kKCItICRpdFxuIikgfQogICAgICAgIH0KICAgICAgICB2YWwgZmlsZSA9IEZpbGUoZGlyLCAianVtcF8kc3RhbXAudHh0IikKICAgICAgICBmaWxlLndyaXRlVGV4dCh0ZXh0KQogICAgICAgIFRvYXN0Lm1ha2VUZXh0KHRoaXMsICLlt7Lkv53lrZjvvJoke2ZpbGUuYWJzb2x1dGVQYXRofSIsIFRvYXN0LkxFTkdUSF9MT05HKS5zaG93KCkKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25EZXN0cm95KCkgewogICAgICAgIHJ1bm5pbmcgPSBmYWxzZQogICAgICAgIGFuYWx5c2lzRXhlY3V0b3Iuc2h1dGRvd25Ob3coKQogICAgICAgIGVuZ2luZS5jbG9zZSgpCiAgICAgICAgc3VwZXIub25EZXN0cm95KCkKICAgIH0KfQo=
+package com.jumpai.mocap
+
+import android.Manifest
+import android.content.pm.PackageManager
+import android.os.Bundle
+import android.widget.Button
+import android.widget.LinearLayout
+import android.widget.TextView
+import android.widget.Toast
+import androidx.activity.result.contract.ActivityResultContracts
+import androidx.appcompat.app.AppCompatActivity
+import androidx.camera.core.AspectRatio
+import androidx.camera.core.CameraSelector
+import androidx.camera.core.ImageAnalysis
+import androidx.camera.core.Preview
+import androidx.camera.lifecycle.ProcessCameraProvider
+import androidx.camera.view.PreviewView
+import androidx.core.content.ContextCompat
+import java.io.File
+import java.text.SimpleDateFormat
+import java.util.Date
+import java.util.Locale
+import java.util.concurrent.ExecutorService
+import java.util.concurrent.Executors
+import kotlin.math.max
+
+class MainActivity : AppCompatActivity() {
+
+    private lateinit var previewView: PreviewView
+    private lateinit var overlayView: OverlayView
+    private lateinit var statusText: TextView
+    private lateinit var reportPanel: LinearLayout
+    private lateinit var reportTitle: TextView
+    private lateinit var reportMetrics: TextView
+    private lateinit var reportAdvices: TextView
+
+    private lateinit var engine: PoseEngine
+    private lateinit var analysisExecutor: ExecutorService
+    private val jumpAnalyzer = JumpAnalyzer()
+    private val cadence = CadenceTracker()
+
+    private var mode = SportMode.LONG_JUMP
+    private var useFrontCamera = false
+    private var showGhost = true
+    private var running = true
+    private var delegateName = "GPU"
+    private var fps = 0f
+    private var lastFrameTs = -1L
+    private var lastReportStamp = 0L
+
+    private val requestCamera = registerForActivityResult(
+        ActivityResultContracts.RequestPermission()
+    ) { granted ->
+        if (granted) startCamera() else statusText.text = "需要授予摄像头权限才能实时分析"
+    }
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        setContentView(R.layout.activity_main)
+
+        previewView = findViewById(R.id.previewView)
+        overlayView = findViewById(R.id.overlayView)
+        statusText = findViewById(R.id.statusText)
+        reportPanel = findViewById(R.id.reportPanel)
+        reportTitle = findViewById(R.id.reportTitle)
+        reportMetrics = findViewById(R.id.reportMetrics)
+        reportAdvices = findViewById(R.id.reportAdvices)
+
+        engine = PoseEngine(this)
+        analysisExecutor = Executors.newSingleThreadExecutor()
+
+        val btnModeJump = findViewById<Button>(R.id.btnModeJump)
+        val btnModeRun = findViewById<Button>(R.id.btnModeRun)
+        val btnModeRope = findViewById<Button>(R.id.btnModeRope)
+        val btnGhost = findViewById<Button>(R.id.btnGhost)
+        val btnCamera = findViewById<Button>(R.id.btnCamera)
+        val btnFreeze = findViewById<Button>(R.id.btnFreeze)
+        val btnReset = findViewById<Button>(R.id.btnReset)
+        val btnReport = findViewById<Button>(R.id.btnReport)
+        val btnSave = findViewById<Button>(R.id.btnSave)
+        val btnCloseReport = findViewById<Button>(R.id.btnCloseReport)
+
+        fun selectMode(m: SportMode) {
+            mode = m
+            jumpAnalyzer.reset()
+            cadence.reset()
+            btnModeJump.setBackgroundColor(if (m == SportMode.LONG_JUMP) 0xFFB6FF3B.toInt() else 0xFF23323D.toInt())
+            btnModeRun.setBackgroundColor(if (m == SportMode.RUNNING) 0xFFB6FF3B.toInt() else 0xFF23323D.toInt())
+            btnModeRope.setBackgroundColor(if (m == SportMode.ROPE_SKIP) 0xFFB6FF3B.toInt() else 0xFF23323D.toInt())
+            Toast.makeText(this, "已切换：${m.label}", Toast.LENGTH_SHORT).show()
+        }
+        btnModeJump.setOnClickListener { selectMode(SportMode.LONG_JUMP) }
+        btnModeRun.setOnClickListener { selectMode(SportMode.RUNNING) }
+        btnModeRope.setOnClickListener { selectMode(SportMode.ROPE_SKIP) }
+        selectMode(SportMode.LONG_JUMP)
+
+        btnGhost.setOnClickListener {
+            showGhost = !showGhost
+            btnGhost.text = if (showGhost) "叠影 ON" else "叠影 OFF"
+        }
+        btnCamera.setOnClickListener {
+            useFrontCamera = !useFrontCamera
+            previewView.rotationY = if (useFrontCamera) 180f else 0f
+            startCamera()
+        }
+        btnFreeze.setOnClickListener {
+            val r = jumpAnalyzer.freezeCurrentAsTakeoff()
+            if (r != null) {
+                showReport(r)
+                Toast.makeText(this, "已定格当前起跳瞬间", Toast.LENGTH_SHORT).show()
+            } else {
+                Toast.makeText(this, "请先站进画面，让 AI 捕捉到人体", Toast.LENGTH_SHORT).show()
+            }
+        }
+        btnReset.setOnClickListener {
+            jumpAnalyzer.reset()
+            cadence.reset()
+            reportPanel.visibility = android.view.View.GONE
+            Toast.makeText(this, "已重置，准备下一次试跳", Toast.LENGTH_SHORT).show()
+        }
+        btnReport.setOnClickListener {
+            val r = jumpAnalyzer.lastReport
+            if (r != null) showReport(r)
+            else Toast.makeText(this, "还没有完成一次起跳，先跳一次或点「定格起跳」", Toast.LENGTH_SHORT).show()
+        }
+        btnSave.setOnClickListener { saveReport() }
+        btnCloseReport.setOnClickListener { reportPanel.visibility = android.view.View.GONE }
+
+        engine.initialize { ok, delegate, err ->
+            runOnUiThread {
+                if (ok) {
+                    delegateName = delegate
+                    statusText.visibility = android.view.View.GONE
+                    if (ContextCompat.checkSelfPermission(this, Manifest.permission.CAMERA)
+                        == PackageManager.PERMISSION_GRANTED
+                    ) startCamera() else requestCamera.launch(Manifest.permission.CAMERA)
+                } else {
+                    statusText.text = "模型加载失败：$err"
+                }
+            }
+        }
+    }
+
+    private fun startCamera() {
+        val providerFuture = ProcessCameraProvider.getInstance(this)
+        providerFuture.addListener({
+            try {
+                val provider = providerFuture.get()
+                val preview = Preview.Builder()
+                    .setTargetAspectRatio(AspectRatio.RATIO_4_3)
+                    .build()
+                    .also { it.setSurfaceProvider(previewView.surfaceProvider) }
+
+                val analysis = ImageAnalysis.Builder()
+                    .setTargetAspectRatio(AspectRatio.RATIO_4_3)
+                    .setBackpressureStrategy(ImageAnalysis.STRATEGY_KEEP_ONLY_LATEST)
+                    .setOutputImageFormat(ImageAnalysis.OUTPUT_IMAGE_FORMAT_YUV_420_888)
+                    .build()
+
+                analysis.setAnalyzer(analysisExecutor) { proxy -> processFrame(proxy) }
+
+                val selector = if (useFrontCamera) CameraSelector.DEFAULT_FRONT_CAMERA
+                else CameraSelector.DEFAULT_BACK_CAMERA
+                provider.unbindAll()
+                provider.bindToLifecycle(this, selector, preview, analysis)
+                previewView.rotationY = if (useFrontCamera) 180f else 0f
+            } catch (e: Exception) {
+                runOnUiThread { statusText.visibility = android.view.View.VISIBLE; statusText.text = "相机启动失败：${e.message}" }
+            }
+        }, ContextCompat.getMainExecutor(this))
+    }
+
+    private fun processFrame(proxy: androidx.camera.core.ImageProxy) {
+        if (!running) {
+            proxy.close()
+            return
+        }
+        val bitmap = try {
+            ImageUtils.toBitmap(proxy, useFrontCamera)
+        } catch (e: Exception) {
+            proxy.close()
+            return
+        }
+        val w = bitmap.width
+        val h = bitmap.height
+        val tsMs = proxy.imageInfo.timestamp / 1_000_000L
+        val pose = engine.detect(bitmap, tsMs)
+        proxy.close()
+
+        val dt = tsMs - lastFrameTs
+        if (dt in 1..500) fps = fps * 0.85f + (1000f / dt) * 0.15f
+        lastFrameTs = tsMs
+
+        var geometry: PoseGeometry? = null
+        var angles: Angles? = null
+        if (pose != null) {
+            geometry = Biomechanics.geometry(pose.landmarks, w.toFloat() / h.toFloat())
+            if (geometry != null) {
+                val raw = Biomechanics.angles(geometry)
+                angles = if (mode == SportMode.LONG_JUMP) {
+                    jumpAnalyzer.update(raw, geometry.hip.y, maxOf(geometry.ankle.y, geometry.foot.y), tsMs)
+                } else {
+                    cadence.update(raw.knee, tsMs)
+                    raw
+                }
+                jumpAnalyzer.lastReport?.let { rep ->
+                    if (rep.createdAtMs != lastReportStamp) {
+                        lastReportStamp = rep.createdAtMs
+                        runOnUiThread {
+                            showReport(rep)
+                            Toast.makeText(this, "起跳分析完成 · 评分 ${rep.score}", Toast.LENGTH_SHORT).show()
+                        }
+                    }
+                }
+            }
+        }
+
+        val report = jumpAnalyzer.lastReport
+        val shot = OverlayView.RenderState(
+            geometry = geometry,
+            angles = angles,
+            phase = jumpAnalyzer.phase,
+            mode = mode,
+            fps = fps,
+            inferenceMs = pose?.inferenceMs ?: 0L,
+            delegate = delegateName,
+            takeoffWindowMs = jumpAnalyzer.takeoffWindowMs,
+            flightMs = jumpAnalyzer.flightMs,
+            cadence = cadence.cadence,
+            showGhost = showGhost,
+            imgW = w,
+            imgH = h,
+            mirrorX = false,
+            report = report
+        )
+        runOnUiThread { overlayView.render(shot) }
+    }
+
+    private fun showReport(r: RepReport) {
+        reportTitle.text = "起跳瞬间分析报告 · 评分 ${r.score}"
+        val a = r.takeoffAngles
+        reportMetrics.text = "展髋 %.1f° (标准 170°) · 膝蹬伸 %.1f° (175°) · 踝 %.1f° (165°)\n蹬伸 ${r.takeoffWindowMs}ms · 腾空 ${r.flightMs}ms · 参考增益 +${r.estimatedGainCm}cm"
+            .format(a.hip, a.knee, a.ankle)
+        reportAdvices.text = r.advices.joinToString("\n\n") { "• $it" }
+        reportPanel.visibility = android.view.View.VISIBLE
+    }
+
+    private fun saveReport() {
+        val r = jumpAnalyzer.lastReport ?: return
+        val dir = File(filesDir, "reports")
+        dir.mkdirs()
+        val stamp = SimpleDateFormat("yyyyMMdd_HHmmss", Locale.CHINA).format(Date(r.createdAtMs))
+        val a = r.takeoffAngles
+        val text = buildString {
+            append("立定跳远 AI 动捕报告 $stamp\n")
+            append("评分：${r.score}\n")
+            append("展髋：%.1f°（参考 170°）\n".format(a.hip))
+            append("膝蹬伸：%.1f°（参考 175°）\n".format(a.knee))
+            append("踝蹬伸：%.1f°（参考 165°）\n".format(a.ankle))
+            append("躯干前倾：%.1f°（参考 18°）\n".format(a.trunkLean))
+            append("摆臂角：%.1f°（参考 155°）\n".format(a.armSwing))
+            append("蹬伸用时：${r.takeoffWindowMs}ms，腾空：${r.flightMs}ms\n")
+            append("角度对标参考增益：+${r.estimatedGainCm}cm（非精确测距）\n\n改进建议：\n")
+            r.advices.forEach { append("- $it\n") }
+        }
+        val file = File(dir, "jump_$stamp.txt")
+        file.writeText(text)
+        Toast.makeText(this, "已保存：${file.absolutePath}", Toast.LENGTH_LONG).show()
+    }
+
+    override fun onDestroy() {
+        running = false
+        analysisExecutor.shutdownNow()
+        engine.close()
+        super.onDestroy()
+    }
+}
